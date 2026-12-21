@@ -2,10 +2,10 @@
 
 ``VERSION`` is a constant, because ``importlib.metadata`` costs more than the
 start of the interpreter. ``version`` in ``pyproject.toml`` must be the same
-text; a test compares the two.
+text. Release Please updates both values, and a test compares them.
 """
 
-VERSION = "0.1.0"
+VERSION = "0.1.0"  # x-release-please-version
 FLAGS = ("--version", "-v", "-V")
 
 

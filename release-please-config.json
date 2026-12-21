@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "python",
+  "initial-version": "0.1.0",
+  "include-component-in-tag": false,
+  "packages": {
+    ".": {
+      "package-name": "youtube-axi",
+      "extra-files": [
+        {"type": "toml", "path": "pyproject.toml", "jsonpath": "$.project.version"},
+        "src/youtube_axi/_version.py"
+      ]
+    }
+  }
+}

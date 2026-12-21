@@ -1,0 +1,2606 @@
+{
+ "wireMagic": "pb3",
+ "pens": [
+  {}
+ ],
+ "wsWinStyles": [
+  {}
+ ],
+ "wpWinPositions": [
+  {}
+ ],
+ "events": [
+  {
+   "tStartMs": 299,
+   "dDurationMs": 3334,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 3635,
+   "dDurationMs": 2942,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 6863,
+   "dDurationMs": 2348,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 9244,
+   "dDurationMs": 4670,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 13914,
+   "dDurationMs": 4305,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 18219,
+   "dDurationMs": 5031,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 23250,
+   "dDurationMs": 1597,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 25155,
+   "dDurationMs": 2947,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 28467,
+   "dDurationMs": 5502,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 34236,
+   "dDurationMs": 3521,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 37757,
+   "dDurationMs": 3528,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 41311,
+   "dDurationMs": 1776,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 43371,
+   "dDurationMs": 3084,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 46463,
+   "dDurationMs": 3830,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 50294,
+   "dDurationMs": 3229,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 53823,
+   "dDurationMs": 4712,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 58535,
+   "dDurationMs": 4408,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 63243,
+   "dDurationMs": 3301,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 66726,
+   "dDurationMs": 3648,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 70374,
+   "dDurationMs": 3533,
+   "segs": [
+    {
+     "utf8": "Okay, so the new habit that PondCare has taught me is called Quiet Skim. It sits beside the willow and keeps the pump clear."
+    }
+   ]
+  },
+  {
+   "tStartMs": 73907,
+   "dDurationMs": 3300,
+   "segs": [
+    {
+     "utf8": "Okay, so the new habit that PondCare has taught me is called Quiet Skim. It sits beside the willow and keeps the pump clear."
+    }
+   ]
+  },
+  {
+   "tStartMs": 77364,
+   "dDurationMs": 1918,
+   "segs": [
+    {
+     "utf8": "Okay, so the new habit that PondCare has taught me is called Quiet Skim. Then we rinse the basket and invite the frogs back to the edge."
+    }
+   ]
+  },
+  {
+   "tStartMs": 79529,
+   "dDurationMs": 2552,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 82081,
+   "dDurationMs": 5016,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 87098,
+   "dDurationMs": 1968,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 89320,
+   "dDurationMs": 3429,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 92749,
+   "dDurationMs": 1685,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 94453,
+   "dDurationMs": 2299,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 96955,
+   "dDurationMs": 3831,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 100802,
+   "dDurationMs": 3880,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 104683,
+   "dDurationMs": 2391,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 107450,
+   "dDurationMs": 5161,
+   "segs": [
+    {
+     "utf8": "Later notes are written by patient gardeners that leave clear traces."
+    }
+   ]
+  },
+  {
+   "tStartMs": 112874,
+   "dDurationMs": 4080,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 116954,
+   "dDurationMs": 3763,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 120722,
+   "dDurationMs": 5291,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 126014,
+   "dDurationMs": 6422,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 132436,
+   "dDurationMs": 5504,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 138240,
+   "dDurationMs": 4028,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 142568,
+   "dDurationMs": 3576,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 146159,
+   "dDurationMs": 4585,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 150744,
+   "dDurationMs": 3503,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 154547,
+   "dDurationMs": 2988,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 157549,
+   "dDurationMs": 1828,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 159664,
+   "dDurationMs": 4799,
+   "segs": [
+    {
+     "utf8": "We thank the heron at dawn and the turtle on the warm stone ledge."
+    }
+   ]
+  },
+  {
+   "tStartMs": 164763,
+   "dDurationMs": 5096,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 169861,
+   "dDurationMs": 4358,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 174224,
+   "dDurationMs": 4580,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 178804,
+   "dDurationMs": 4218,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 183022,
+   "dDurationMs": 3151,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 186342,
+   "dDurationMs": 3598,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 190317,
+   "dDurationMs": 4175,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 194512,
+   "dDurationMs": 1166,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 195715,
+   "dDurationMs": 1588,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 197503,
+   "dDurationMs": 2976,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 200504,
+   "dDurationMs": 3195,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 203702,
+   "dDurationMs": 4819,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 208524,
+   "dDurationMs": 2964,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 211521,
+   "dDurationMs": 4461,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 215983,
+   "dDurationMs": 3633,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 219616,
+   "dDurationMs": 3683,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 223322,
+   "dDurationMs": 1716,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 225343,
+   "dDurationMs": 2163,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 227508,
+   "dDurationMs": 1634,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 229297,
+   "dDurationMs": 2706,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 232003,
+   "dDurationMs": 4614,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 236903,
+   "dDurationMs": 3394,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 240536,
+   "dDurationMs": 1477,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 242017,
+   "dDurationMs": 4217,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 246235,
+   "dDurationMs": 5459,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 251712,
+   "dDurationMs": 2886,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 254889,
+   "dDurationMs": 4877,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 260066,
+   "dDurationMs": 4018,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 264090,
+   "dDurationMs": 4474,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 268565,
+   "dDurationMs": 4091,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 272656,
+   "dDurationMs": 3997,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 276656,
+   "dDurationMs": 1879,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 278835,
+   "dDurationMs": 6868,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 285707,
+   "dDurationMs": 7551,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 293458,
+   "dDurationMs": 4944,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 298432,
+   "dDurationMs": 7350,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 305782,
+   "dDurationMs": 4253,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 310066,
+   "dDurationMs": 5588,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 315656,
+   "dDurationMs": 1880,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 317795,
+   "dDurationMs": 1294,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 319139,
+   "dDurationMs": 2828,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 322218,
+   "dDurationMs": 5077,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 327308,
+   "dDurationMs": 4463,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 331832,
+   "dDurationMs": 5029,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 337228,
+   "dDurationMs": 2306,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 339902,
+   "dDurationMs": 5059,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 344962,
+   "dDurationMs": 2480,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 347742,
+   "dDurationMs": 2560,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 350312,
+   "dDurationMs": 2176,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 352688,
+   "dDurationMs": 3056,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 356044,
+   "dDurationMs": 5561,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 361605,
+   "dDurationMs": 2934,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 364559,
+   "dDurationMs": 2845,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 367565,
+   "dDurationMs": 3478,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 371351,
+   "dDurationMs": 2424,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 373777,
+   "dDurationMs": 2202,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 376396,
+   "dDurationMs": 4691,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 381409,
+   "dDurationMs": 4628,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 386038,
+   "dDurationMs": 3220,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 389543,
+   "dDurationMs": 4354,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 393897,
+   "dDurationMs": 5048,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 399291,
+   "dDurationMs": 4915,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 404212,
+   "dDurationMs": 2355,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 406776,
+   "dDurationMs": 4663,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 411439,
+   "dDurationMs": 3858,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 415298,
+   "dDurationMs": 2405,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 418003,
+   "dDurationMs": 3004,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 421014,
+   "dDurationMs": 2763,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 424065,
+   "dDurationMs": 3675,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 428006,
+   "dDurationMs": 2982,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 431208,
+   "dDurationMs": 3864,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 435340,
+   "dDurationMs": 4210,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 439566,
+   "dDurationMs": 3871,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 443438,
+   "dDurationMs": 2512,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 446279,
+   "dDurationMs": 2810,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 449349,
+   "dDurationMs": 4768,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 454135,
+   "dDurationMs": 2416,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 456858,
+   "dDurationMs": 4257,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 461315,
+   "dDurationMs": 1924,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 463400,
+   "dDurationMs": 1999,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 465400,
+   "dDurationMs": 3701,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 469149,
+   "dDurationMs": 4348,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 473497,
+   "dDurationMs": 4976,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 478474,
+   "dDurationMs": 4465,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 482952,
+   "dDurationMs": 3615,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 486573,
+   "dDurationMs": 2466,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 489339,
+   "dDurationMs": 2003,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 491409,
+   "dDurationMs": 4487,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 495896,
+   "dDurationMs": 1971,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 498156,
+   "dDurationMs": 4308,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 502664,
+   "dDurationMs": 3089,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 506082,
+   "dDurationMs": 3201,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 509283,
+   "dDurationMs": 1574,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 510910,
+   "dDurationMs": 5220,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 516131,
+   "dDurationMs": 2245,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 518676,
+   "dDurationMs": 3513,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 522189,
+   "dDurationMs": 3786,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 525976,
+   "dDurationMs": 5093,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 531077,
+   "dDurationMs": 4558,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 535683,
+   "dDurationMs": 2038,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 537987,
+   "dDurationMs": 3508,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 541653,
+   "dDurationMs": 5342,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 547250,
+   "dDurationMs": 1880,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 549430,
+   "dDurationMs": 3886,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 553317,
+   "dDurationMs": 4877,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 558494,
+   "dDurationMs": 3303,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 561811,
+   "dDurationMs": 1813,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 563853,
+   "dDurationMs": 4851,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 569004,
+   "dDurationMs": 3211,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 572237,
+   "dDurationMs": 4481,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 577092,
+   "dDurationMs": 3081,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 580180,
+   "dDurationMs": 3692,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 583881,
+   "dDurationMs": 4250,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 588192,
+   "dDurationMs": 4416,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 592611,
+   "dDurationMs": 2050,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 594958,
+   "dDurationMs": 3179,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 598141,
+   "dDurationMs": 4140,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 602458,
+   "dDurationMs": 3750,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 606210,
+   "dDurationMs": 1305,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 607824,
+   "dDurationMs": 5233,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 613060,
+   "dDurationMs": 4099,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 617160,
+   "dDurationMs": 4714,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 621876,
+   "dDurationMs": 3909,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 625801,
+   "dDurationMs": 3673,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 629475,
+   "dDurationMs": 4955,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 634432,
+   "dDurationMs": 3803,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 638235,
+   "dDurationMs": 3905,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 642315,
+   "dDurationMs": 1958,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 644283,
+   "dDurationMs": 2985,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 647700,
+   "dDurationMs": 3506,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 651206,
+   "dDurationMs": 4771,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 655989,
+   "dDurationMs": 5549,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 661704,
+   "dDurationMs": 1572,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 663644,
+   "dDurationMs": 5088,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 669116,
+   "dDurationMs": 5205,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 674331,
+   "dDurationMs": 3658,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 677989,
+   "dDurationMs": 1794,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 680147,
+   "dDurationMs": 4083,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 684530,
+   "dDurationMs": 3408,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 688088,
+   "dDurationMs": 1488,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 689733,
+   "dDurationMs": 4102,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 694050,
+   "dDurationMs": 2365,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 696743,
+   "dDurationMs": 3133,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 700161,
+   "dDurationMs": 4104,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 704278,
+   "dDurationMs": 3783,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 708350,
+   "dDurationMs": 4381,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 713047,
+   "dDurationMs": 2301,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 715364,
+   "dDurationMs": 1794,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 717385,
+   "dDurationMs": 1699,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 719395,
+   "dDurationMs": 2882,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 722567,
+   "dDurationMs": 3944,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 726820,
+   "dDurationMs": 3991,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 731072,
+   "dDurationMs": 4192,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 735283,
+   "dDurationMs": 4112,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 739395,
+   "dDurationMs": 3821,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 743217,
+   "dDurationMs": 3911,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 747133,
+   "dDurationMs": 4079,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 751463,
+   "dDurationMs": 3304,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 755064,
+   "dDurationMs": 3424,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 758488,
+   "dDurationMs": 1540,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 760228,
+   "dDurationMs": 4545,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 764773,
+   "dDurationMs": 1498,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 766449,
+   "dDurationMs": 4491,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 771321,
+   "dDurationMs": 3787,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 775108,
+   "dDurationMs": 1291,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 776442,
+   "dDurationMs": 3876,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 780318,
+   "dDurationMs": 3653,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 784028,
+   "dDurationMs": 1678,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 785897,
+   "dDurationMs": 4134,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 790043,
+   "dDurationMs": 4320,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 794364,
+   "dDurationMs": 3219,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 797584,
+   "dDurationMs": 2214,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 800093,
+   "dDurationMs": 2466,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 802570,
+   "dDurationMs": 4867,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 807442,
+   "dDurationMs": 3688,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 811379,
+   "dDurationMs": 5140,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 816519,
+   "dDurationMs": 2265,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 819084,
+   "dDurationMs": 3166,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 822251,
+   "dDurationMs": 5018,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 827269,
+   "dDurationMs": 4274,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 831543,
+   "dDurationMs": 2884,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 834763,
+   "dDurationMs": 3277,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 838340,
+   "dDurationMs": 5219,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 843814,
+   "dDurationMs": 4955,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 848769,
+   "dDurationMs": 3540,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 852673,
+   "dDurationMs": 4302,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 856976,
+   "dDurationMs": 4545,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 861920,
+   "dDurationMs": 3724,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 865644,
+   "dDurationMs": 3204,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 868849,
+   "dDurationMs": 3434,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 872283,
+   "dDurationMs": 4410,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 876694,
+   "dDurationMs": 4021,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 880716,
+   "dDurationMs": 3247,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 883975,
+   "dDurationMs": 4040,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 888233,
+   "dDurationMs": 1701,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 889979,
+   "dDurationMs": 5073,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 895062,
+   "dDurationMs": 2294,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 897656,
+   "dDurationMs": 3516,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 901172,
+   "dDurationMs": 4426,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 905599,
+   "dDurationMs": 4327,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 909927,
+   "dDurationMs": 5418,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 915353,
+   "dDurationMs": 4385,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 919888,
+   "dDurationMs": 4210,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 924098,
+   "dDurationMs": 3487,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 927588,
+   "dDurationMs": 3065,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 930953,
+   "dDurationMs": 1570,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 932541,
+   "dDurationMs": 2114,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 934955,
+   "dDurationMs": 2997,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 938009,
+   "dDurationMs": 2827,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  },
+  {
+   "tStartMs": 941044,
+   "dDurationMs": 4334,
+   "segs": [
+    {
+     "utf8": "algae low and the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 945379,
+   "dDurationMs": 4023,
+   "segs": [
+    {
+     "utf8": "frogs like the quiet"
+    }
+   ]
+  },
+  {
+   "tStartMs": 949402,
+   "dDurationMs": 3219,
+   "segs": [
+    {
+     "utf8": "edge we plant marsh"
+    }
+   ]
+  },
+  {
+   "tStartMs": 953048,
+   "dDurationMs": 1859,
+   "segs": [
+    {
+     "utf8": "grass in baskets and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 954936,
+   "dDurationMs": 5508,
+   "segs": [
+    {
+     "utf8": "add a flat stone"
+    }
+   ]
+  },
+  {
+   "tStartMs": 960444,
+   "dDurationMs": 3873,
+   "segs": [
+    {
+     "utf8": "for birds to drink"
+    }
+   ]
+  },
+  {
+   "tStartMs": 964488,
+   "dDurationMs": 3939,
+   "segs": [
+    {
+     "utf8": "after rain we top"
+    }
+   ]
+  },
+  {
+   "tStartMs": 968427,
+   "dDurationMs": 4094,
+   "segs": [
+    {
+     "utf8": "up the basin and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 972522,
+   "dDurationMs": 3184,
+   "segs": [
+    {
+     "utf8": "watch ripples cross the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 975994,
+   "dDurationMs": 4667,
+   "segs": [
+    {
+     "utf8": "dark glass hello again"
+    }
+   ]
+  },
+  {
+   "tStartMs": 980664,
+   "dDurationMs": 4453,
+   "segs": [
+    {
+     "utf8": "to the weekend garden"
+    }
+   ]
+  },
+  {
+   "tStartMs": 985449,
+   "dDurationMs": 2960,
+   "segs": [
+    {
+     "utf8": "hour where we tend"
+    }
+   ]
+  },
+  {
+   "tStartMs": 988409,
+   "dDurationMs": 3816,
+   "segs": [
+    {
+     "utf8": "a small pond we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 992340,
+   "dDurationMs": 2324,
+   "segs": [
+    {
+     "utf8": "skim leaves from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 994864,
+   "dDurationMs": 3222,
+   "segs": [
+    {
+     "utf8": "surface rinse the pump"
+    }
+   ]
+  },
+  {
+   "tStartMs": 998348,
+   "dDurationMs": 4056,
+   "segs": [
+    {
+     "utf8": "filter and check the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1002476,
+   "dDurationMs": 4003,
+   "segs": [
+    {
+     "utf8": "water shade from the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1006480,
+   "dDurationMs": 3665,
+   "segs": [
+    {
+     "utf8": "willow keeps algae low"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1010146,
+   "dDurationMs": 3769,
+   "segs": [
+    {
+     "utf8": "and the frogs like"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1013915,
+   "dDurationMs": 3904,
+   "segs": [
+    {
+     "utf8": "the quiet edge we"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1017822,
+   "dDurationMs": 3687,
+   "segs": [
+    {
+     "utf8": "plant marsh grass in"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1021717,
+   "dDurationMs": 4680,
+   "segs": [
+    {
+     "utf8": "baskets and add a"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1026457,
+   "dDurationMs": 3873,
+   "segs": [
+    {
+     "utf8": "flat stone for birds"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1030332,
+   "dDurationMs": 4177,
+   "segs": [
+    {
+     "utf8": "to drink after rain"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1034521,
+   "dDurationMs": 2388,
+   "segs": [
+    {
+     "utf8": "we top up the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1037109,
+   "dDurationMs": 2371,
+   "segs": [
+    {
+     "utf8": "basin and watch ripples"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1039480,
+   "dDurationMs": 3539,
+   "segs": [
+    {
+     "utf8": "cross the dark glass"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1043319,
+   "dDurationMs": 4204,
+   "segs": [
+    {
+     "utf8": "hello again to the"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1047533,
+   "dDurationMs": 3662,
+   "segs": [
+    {
+     "utf8": "weekend garden hour where"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1051207,
+   "dDurationMs": 5056,
+   "segs": [
+    {
+     "utf8": "we tend a small"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1056417,
+   "dDurationMs": 4878,
+   "segs": [
+    {
+     "utf8": "pond we skim leaves"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1061296,
+   "dDurationMs": 4684,
+   "segs": [
+    {
+     "utf8": "from the surface rinse"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1066180,
+   "dDurationMs": 3399,
+   "segs": [
+    {
+     "utf8": "the pump filter and"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1069580,
+   "dDurationMs": 1260,
+   "segs": [
+    {
+     "utf8": "check the water shade"
+    }
+   ]
+  },
+  {
+   "tStartMs": 1071005,
+   "dDurationMs": 794,
+   "segs": [
+    {
+     "utf8": "from the willow keeps"
+    }
+   ]
+  }
+ ]
+}

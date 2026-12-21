@@ -1,0 +1,16 @@
+{
+ "case": "removed for a policy violation",
+ "recorded": "2026-11-12",
+ "yt_dlp": "2026.10.26",
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--",
+  "PolicyGone1"
+ ],
+ "exit_code": 1,
+ "stderr": "ERROR: [youtube] PolicyGone1: This video has been removed for violating YouTube's policy on hate speech. Learn more about combating hate speech in your country.\n"
+}

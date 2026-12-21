@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Install a copied wheel in a dedicated uv tool environment; never edit user config."""
+
+import hashlib
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+from youtube_axi.adapters.toon import field  # noqa: E402
+
+
+def invoke(argv: list[str], env: dict[str, str] | None = None) -> str:
+    """Capture tool noise and bound execution; the boundary reports failures."""
+    result = subprocess.run(
+        argv,
+        cwd=ROOT,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=180,
+        check=True,
+    )
+    return result.stdout.strip()
+
+
+def main() -> int:
+    """Validate options before building or changing an installation."""
+    args = sys.argv[1:]
+    prefix = None
+    uninstall = False
+    help_requested = False
+    while args:
+        item = args.pop(0)
+        if (
+            item == "--prefix"
+            and args
+            and not args[0].startswith("-")
+            and prefix is None
+        ):
+            prefix = Path(args.pop(0)).expanduser()
+            if not prefix.is_absolute():
+                field("error", "--prefix must be an absolute path")
+                return 2
+        elif item == "--uninstall" and not uninstall:
+            uninstall = True
+        elif item in {"--help", "-h"}:
+            help_requested = True
+        else:
+            field("error", "unknown argument or missing value")
+            field("help", "valid flags: --prefix <absolute-path>, --uninstall, --help")
+            return 2
+    if help_requested:
+        field("usage", "scripts/install [--prefix <absolute-path>] [--uninstall]")
+        field(
+            "defaults", "launcher=~/.local/bin; data=$XDG_DATA_HOME/youtube-axi/tools"
+        )
+        field(
+            "examples",
+            "scripts/install; scripts/install --prefix /path/to/prefix; "
+            "scripts/install --uninstall",
+        )
+        return 0
+    uv = shutil.which("uv")
+    if not uv:
+        field("error", "installer prerequisite uv is missing")
+        field("help", "Install uv using your machine setup, then retry scripts/install")
+        return 1
+    data = os.environ.get("XDG_DATA_HOME", "")
+    data_home = Path(data) if data.startswith("/") else Path.home() / ".local/share"
+    tool_dir = ((prefix / "share") if prefix else data_home) / "youtube-axi/tools"
+    bin_dir = (prefix if prefix else Path.home() / ".local") / "bin"
+    tool_dir, bin_dir = tool_dir.resolve(), bin_dir.resolve()
+    launcher = bin_dir / "youtube-axi"
+    if (launcher.exists() or launcher.is_symlink()) and (
+        not launcher.is_symlink()
+        or not launcher.resolve().is_relative_to(tool_dir / "youtube-axi")
+    ):
+        field("error", "youtube-axi launcher exists and is not owned by this installer")
+        field(
+            "help",
+            "Choose a separate user prefix with "
+            "scripts/install --prefix '<absolute-path>'",
+        )
+        return 1
+    env = dict(
+        os.environ,
+        UV_TOOL_DIR=str(tool_dir),
+        UV_TOOL_BIN_DIR=str(bin_dir),
+        UV_NO_PROGRESS="1",
+    )
+    try:
+        if uninstall:
+            if (tool_dir / "youtube-axi").exists():
+                invoke([uv, "tool", "uninstall", "youtube-axi"], env)
+            field("status", "uninstalled; configuration and state preserved")
+            return 0
+        inputs = ("pyproject.toml", "README.md", "LICENSE")
+        source_paths = [ROOT / name for name in inputs] + sorted(
+            p
+            for p in (ROOT / "src").rglob("*")
+            if p.is_file() and "__pycache__" not in p.parts
+        )
+        digest = hashlib.sha256()
+        for path in source_paths:
+            digest.update(
+                str(path.relative_to(ROOT)).encode() + b"\0" + path.read_bytes()
+            )
+        git = shutil.which("git")
+        revision = "source-archive"
+        if git and (ROOT / ".git").exists():
+            revision = invoke([git, "rev-parse", "HEAD"])
+            if invoke([git, "status", "--porcelain", "--untracked-files=normal"]):
+                revision += "-dirty"
+        stamp = f"{revision} sha256:{digest.hexdigest()}"
+        receipts = list(
+            (tool_dir / "youtube-axi/lib").glob(
+                "python*/site-packages/youtube_axi/revision.txt"
+            )
+        )
+        if launcher.exists() and any(p.read_text().strip() == stamp for p in receipts):
+            field("status", "already installed (no-op)")
+            field("bin", str(launcher))
+            return 0
+        with tempfile.TemporaryDirectory(prefix="youtube-axi-build-") as temporary:
+            source = Path(temporary) / "source"
+            for path in source_paths:
+                target = source / path.relative_to(ROOT)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(path, target)
+            (source / "src/youtube_axi/revision.txt").write_text(stamp + "\n")
+            output = Path(temporary) / "dist"
+            invoke(
+                [
+                    uv,
+                    "build",
+                    str(source),
+                    "--wheel",
+                    "--no-sources",
+                    "--out-dir",
+                    str(output),
+                ]
+            )
+            (wheel,) = output.glob("*.whl")
+            invoke(
+                [
+                    uv,
+                    "tool",
+                    "install",
+                    "--python",
+                    "3.14",
+                    "--force",
+                    "--no-index",
+                    str(wheel),
+                ],
+                env,
+            )
+        field("status", "installed")
+        field("bin", str(launcher))
+        field("revision", stamp)
+        field(
+            "help",
+            "Put the launcher directory on PATH; run youtube-axi doctor",
+        )
+        return 0
+    except (OSError, ValueError, subprocess.SubprocessError):
+        field("error", "installation operation failed; no configuration was changed")
+        field(
+            "help",
+            "Check prefix permissions, uv/Python availability and build connectivity; "
+            "retry scripts/install with the same options",
+        )
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

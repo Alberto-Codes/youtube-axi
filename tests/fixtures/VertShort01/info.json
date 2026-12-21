@@ -1,0 +1,736 @@
+{
+  "id": "VertShort01",
+  "title": "Timing the Shelf Wipe Challenge",
+  "fulltitle": "Timing the Shelf Wipe Challenge",
+  "channel": "Jules Fenn",
+  "channel_id": "UC0000JulesFennClips0007",
+  "channel_url": "https://www.youtube.com/channel/UC0000JulesFennClips0007",
+  "uploader": "Jules Fenn",
+  "uploader_id": "@jules-fenn-clips",
+  "uploader_url": "https://www.youtube.com/@jules-fenn-clips",
+  "duration": 37,
+  "duration_string": "37",
+  "upload_date": "20221018",
+  "timestamp": 1666116864,
+  "view_count": 1692882422,
+  "like_count": 38681869,
+  "comment_count": 145000,
+  "description": "Watch a short making-of here: https://www.youtube.com/watch?v=MakeOfLink1\n\nMy other socials: https://example.com/jules-fenn",
+  "chapters": null,
+  "heatmap": [
+    {
+      "start_time": 0.0,
+      "end_time": 0.37,
+      "value": 1.0
+    },
+    {
+      "start_time": 0.37,
+      "end_time": 0.74,
+      "value": 0.9616404622428569
+    },
+    {
+      "start_time": 0.74,
+      "end_time": 1.11,
+      "value": 0.8398493696807563
+    },
+    {
+      "start_time": 1.11,
+      "end_time": 1.48,
+      "value": 0.6216457986870413
+    },
+    {
+      "start_time": 1.48,
+      "end_time": 1.85,
+      "value": 0.4977477005938967
+    },
+    {
+      "start_time": 1.85,
+      "end_time": 2.22,
+      "value": 0.38911073203987406
+    },
+    {
+      "start_time": 2.22,
+      "end_time": 2.59,
+      "value": 0.30580309755533347
+    },
+    {
+      "start_time": 2.59,
+      "end_time": 2.96,
+      "value": 0.2625223438522944
+    },
+    {
+      "start_time": 2.96,
+      "end_time": 3.33,
+      "value": 0.22567335827823493
+    },
+    {
+      "start_time": 3.33,
+      "end_time": 3.7,
+      "value": 0.19811191522430324
+    },
+    {
+      "start_time": 3.7,
+      "end_time": 4.07,
+      "value": 0.17990825678162828
+    },
+    {
+      "start_time": 4.07,
+      "end_time": 4.44,
+      "value": 0.15733914625432185
+    },
+    {
+      "start_time": 4.44,
+      "end_time": 4.81,
+      "value": 0.14329538339964623
+    },
+    {
+      "start_time": 4.81,
+      "end_time": 5.18,
+      "value": 0.13155199115880725
+    },
+    {
+      "start_time": 5.18,
+      "end_time": 5.55,
+      "value": 0.1200120977920115
+    },
+    {
+      "start_time": 5.55,
+      "end_time": 5.92,
+      "value": 0.11218045185494933
+    },
+    {
+      "start_time": 5.92,
+      "end_time": 6.29,
+      "value": 0.10605138572908075
+    },
+    {
+      "start_time": 6.29,
+      "end_time": 6.66,
+      "value": 0.10091059573266564
+    },
+    {
+      "start_time": 6.66,
+      "end_time": 7.03,
+      "value": 0.09678616841404264
+    },
+    {
+      "start_time": 7.03,
+      "end_time": 7.4,
+      "value": 0.09271071251303568
+    },
+    {
+      "start_time": 7.4,
+      "end_time": 7.77,
+      "value": 0.09209190823970335
+    },
+    {
+      "start_time": 7.77,
+      "end_time": 8.14,
+      "value": 0.08929842837243442
+    },
+    {
+      "start_time": 8.14,
+      "end_time": 8.51,
+      "value": 0.0852013159936792
+    },
+    {
+      "start_time": 8.51,
+      "end_time": 8.88,
+      "value": 0.08258772378124571
+    },
+    {
+      "start_time": 8.88,
+      "end_time": 9.25,
+      "value": 0.08019301117170753
+    },
+    {
+      "start_time": 9.25,
+      "end_time": 9.62,
+      "value": 0.0769913247030812
+    },
+    {
+      "start_time": 9.62,
+      "end_time": 9.99,
+      "value": 0.07505849692418859
+    },
+    {
+      "start_time": 9.99,
+      "end_time": 10.36,
+      "value": 0.07297662010901182
+    },
+    {
+      "start_time": 10.36,
+      "end_time": 10.73,
+      "value": 0.07001125159472181
+    },
+    {
+      "start_time": 10.73,
+      "end_time": 11.1,
+      "value": 0.06801106239632476
+    },
+    {
+      "start_time": 11.1,
+      "end_time": 11.47,
+      "value": 0.06567885007292472
+    },
+    {
+      "start_time": 11.47,
+      "end_time": 11.84,
+      "value": 0.06394437711160303
+    },
+    {
+      "start_time": 11.84,
+      "end_time": 12.21,
+      "value": 0.06212101485444044
+    },
+    {
+      "start_time": 12.21,
+      "end_time": 12.58,
+      "value": 0.05972079810447692
+    },
+    {
+      "start_time": 12.58,
+      "end_time": 12.95,
+      "value": 0.060358455344780126
+    },
+    {
+      "start_time": 12.95,
+      "end_time": 13.32,
+      "value": 0.058396177842583746
+    },
+    {
+      "start_time": 13.32,
+      "end_time": 13.69,
+      "value": 0.05598479849007539
+    },
+    {
+      "start_time": 13.69,
+      "end_time": 14.06,
+      "value": 0.05440593323704002
+    },
+    {
+      "start_time": 14.06,
+      "end_time": 14.43,
+      "value": 0.052321124309674054
+    },
+    {
+      "start_time": 14.43,
+      "end_time": 14.8,
+      "value": 0.05078053083679241
+    },
+    {
+      "start_time": 14.8,
+      "end_time": 15.17,
+      "value": 0.04909618670579305
+    },
+    {
+      "start_time": 15.17,
+      "end_time": 15.54,
+      "value": 0.046481822884888724
+    },
+    {
+      "start_time": 15.54,
+      "end_time": 15.91,
+      "value": 0.04514485688746209
+    },
+    {
+      "start_time": 15.91,
+      "end_time": 16.28,
+      "value": 0.043896188619382055
+    },
+    {
+      "start_time": 16.28,
+      "end_time": 16.65,
+      "value": 0.04576620746874818
+    },
+    {
+      "start_time": 16.65,
+      "end_time": 17.02,
+      "value": 0.04481206215398826
+    },
+    {
+      "start_time": 17.02,
+      "end_time": 17.39,
+      "value": 0.04355608932571759
+    },
+    {
+      "start_time": 17.39,
+      "end_time": 17.76,
+      "value": 0.04194954904886138
+    },
+    {
+      "start_time": 17.76,
+      "end_time": 18.13,
+      "value": 0.04095023891827488
+    },
+    {
+      "start_time": 18.13,
+      "end_time": 18.5,
+      "value": 0.03961862273957942
+    },
+    {
+      "start_time": 18.5,
+      "end_time": 18.87,
+      "value": 0.03863731680664587
+    },
+    {
+      "start_time": 18.87,
+      "end_time": 19.24,
+      "value": 0.03788268372216313
+    },
+    {
+      "start_time": 19.24,
+      "end_time": 19.61,
+      "value": 0.03663473562198922
+    },
+    {
+      "start_time": 19.61,
+      "end_time": 19.98,
+      "value": 0.03582097160835767
+    },
+    {
+      "start_time": 19.98,
+      "end_time": 20.35,
+      "value": 0.035052603893093955
+    },
+    {
+      "start_time": 20.35,
+      "end_time": 20.72,
+      "value": 0.03386275791077439
+    },
+    {
+      "start_time": 20.72,
+      "end_time": 21.09,
+      "value": 0.0331148120997056
+    },
+    {
+      "start_time": 21.09,
+      "end_time": 21.46,
+      "value": 0.03212180343829763
+    },
+    {
+      "start_time": 21.46,
+      "end_time": 21.83,
+      "value": 0.031368533528780045
+    },
+    {
+      "start_time": 21.83,
+      "end_time": 22.2,
+      "value": 0.030887075563257465
+    },
+    {
+      "start_time": 22.2,
+      "end_time": 22.57,
+      "value": 0.02983665923161891
+    },
+    {
+      "start_time": 22.57,
+      "end_time": 22.94,
+      "value": 0.031125528301029774
+    },
+    {
+      "start_time": 22.94,
+      "end_time": 23.31,
+      "value": 0.030788489720966317
+    },
+    {
+      "start_time": 23.31,
+      "end_time": 23.68,
+      "value": 0.029600495598976765
+    },
+    {
+      "start_time": 23.68,
+      "end_time": 24.05,
+      "value": 0.028980636794067628
+    },
+    {
+      "start_time": 24.05,
+      "end_time": 24.42,
+      "value": 0.028286292051439947
+    },
+    {
+      "start_time": 24.42,
+      "end_time": 24.79,
+      "value": 0.0274859797454834
+    },
+    {
+      "start_time": 24.79,
+      "end_time": 25.16,
+      "value": 0.027016173067870526
+    },
+    {
+      "start_time": 25.16,
+      "end_time": 25.53,
+      "value": 0.026016682895307494
+    },
+    {
+      "start_time": 25.53,
+      "end_time": 25.9,
+      "value": 0.02516490430434584
+    },
+    {
+      "start_time": 25.9,
+      "end_time": 26.27,
+      "value": 0.025065906937536905
+    },
+    {
+      "start_time": 26.27,
+      "end_time": 26.64,
+      "value": 0.025920694801534843
+    },
+    {
+      "start_time": 26.64,
+      "end_time": 27.01,
+      "value": 0.025621387875695522
+    },
+    {
+      "start_time": 27.01,
+      "end_time": 27.38,
+      "value": 0.024928663510856607
+    },
+    {
+      "start_time": 27.38,
+      "end_time": 27.75,
+      "value": 0.02395414773246647
+    },
+    {
+      "start_time": 27.75,
+      "end_time": 28.12,
+      "value": 0.02347374429852071
+    },
+    {
+      "start_time": 28.12,
+      "end_time": 28.49,
+      "value": 0.022404629321605432
+    },
+    {
+      "start_time": 28.49,
+      "end_time": 28.86,
+      "value": 0.021695289654361072
+    },
+    {
+      "start_time": 28.86,
+      "end_time": 29.23,
+      "value": 0.02137090545321941
+    },
+    {
+      "start_time": 29.23,
+      "end_time": 29.6,
+      "value": 0.020481961054245566
+    },
+    {
+      "start_time": 29.6,
+      "end_time": 29.97,
+      "value": 0.019974474162973276
+    },
+    {
+      "start_time": 29.97,
+      "end_time": 30.34,
+      "value": 0.021318847601719988
+    },
+    {
+      "start_time": 30.34,
+      "end_time": 30.71,
+      "value": 0.020558787537658996
+    },
+    {
+      "start_time": 30.71,
+      "end_time": 31.08,
+      "value": 0.019001038636442317
+    },
+    {
+      "start_time": 31.08,
+      "end_time": 31.45,
+      "value": 0.017434647720352216
+    },
+    {
+      "start_time": 31.45,
+      "end_time": 31.82,
+      "value": 0.015149786436779469
+    },
+    {
+      "start_time": 31.82,
+      "end_time": 32.19,
+      "value": 0.013810582774787394
+    },
+    {
+      "start_time": 32.19,
+      "end_time": 32.56,
+      "value": 0.011999489092311173
+    },
+    {
+      "start_time": 32.56,
+      "end_time": 32.93,
+      "value": 0.01097623337884623
+    },
+    {
+      "start_time": 32.93,
+      "end_time": 33.3,
+      "value": 0.00995228321775753
+    },
+    {
+      "start_time": 33.3,
+      "end_time": 33.67,
+      "value": 0.00819116404390946
+    },
+    {
+      "start_time": 33.67,
+      "end_time": 34.04,
+      "value": 0.007298181560604881
+    },
+    {
+      "start_time": 34.04,
+      "end_time": 34.41,
+      "value": 0.0061079497740498916
+    },
+    {
+      "start_time": 34.41,
+      "end_time": 34.78,
+      "value": 0.004799173206091324
+    },
+    {
+      "start_time": 34.78,
+      "end_time": 35.15,
+      "value": 0.0041885222622675584
+    },
+    {
+      "start_time": 35.15,
+      "end_time": 35.52,
+      "value": 0.003036587976148656
+    },
+    {
+      "start_time": 35.52,
+      "end_time": 35.89,
+      "value": 0.0022622531553771
+    },
+    {
+      "start_time": 35.89,
+      "end_time": 36.26,
+      "value": 0.00178431886853803
+    },
+    {
+      "start_time": 36.26,
+      "end_time": 36.63,
+      "value": 0.0
+    },
+    {
+      "start_time": 36.63,
+      "end_time": 37.0,
+      "value": 0.0016308459436877051
+    }
+  ],
+  "live_status": "not_live",
+  "availability": "public",
+  "age_limit": 0,
+  "_has_drm": null,
+  "webpage_url": "https://www.youtube.com/watch?v=VertShort01",
+  "epoch": 1794551471,
+  "is_live": false,
+  "was_live": false,
+  "formats": [
+    {
+      "format_id": "sb2",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 25,
+      "height": 45,
+      "fps": 1.027027027027027,
+      "columns": 10,
+      "rows": 10,
+      "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L1/M$M.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L1/M0.jpg",
+          "duration": 37.0
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "sb3",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 48,
+      "height": 27,
+      "fps": 2.7027027027027026,
+      "columns": 10,
+      "rows": 10,
+      "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L0/default.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L0/default.jpg",
+          "duration": 37.0
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "sb1",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 50,
+      "height": 90,
+      "fps": 1.027027027027027,
+      "columns": 5,
+      "rows": 5,
+      "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L2/M$M.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L2/M0.jpg",
+          "duration": 24.342105263157894
+        },
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L2/M1.jpg",
+          "duration": 12.657894736842106
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "sb0",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 101,
+      "height": 180,
+      "fps": 1.027027027027027,
+      "columns": 3,
+      "rows": 3,
+      "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L3/M$M.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L3/M0.jpg",
+          "duration": 8.763157894736842
+        },
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L3/M1.jpg",
+          "duration": 8.763157894736842
+        },
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L3/M2.jpg",
+          "duration": 8.763157894736842
+        },
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L3/M3.jpg",
+          "duration": 8.763157894736842
+        },
+        {
+          "url": "https://i.ytimg.com/sb/VertShort01/storyboard3_L3/M4.jpg",
+          "duration": 1.94736842105263
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "134",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=134",
+      "format_note": "360p"
+    },
+    {
+      "format_id": "18",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "avc1.42001E",
+      "acodec": "mp4a.40.2",
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=18",
+      "format_note": "360p"
+    },
+    {
+      "format_id": "243",
+      "ext": "webm",
+      "protocol": "https",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=243",
+      "format_note": "360p"
+    },
+    {
+      "format_id": "244",
+      "ext": "webm",
+      "protocol": "https",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "width": 480,
+      "height": 854,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=244",
+      "format_note": "480p"
+    },
+    {
+      "format_id": "397",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "width": 480,
+      "height": 854,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=397",
+      "format_note": "480p"
+    },
+    {
+      "format_id": "136",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=136",
+      "format_note": "720p"
+    },
+    {
+      "format_id": "247",
+      "ext": "webm",
+      "protocol": "https",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=247",
+      "format_note": "720p"
+    },
+    {
+      "format_id": "398",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "av01.0.05M.08",
+      "acodec": "none",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=398",
+      "format_note": "720p"
+    }
+  ],
+  "subtitles": {},
+  "automatic_captions": {},
+  "_fixture": {
+    "role": "a Short: vertical storyboard 101x180",
+    "recorded": "2026-11-12",
+    "source": "a local cache; storyboard formats and some video formats",
+    "trimmed": "stream URLs are placeholders below stream.invalid; no caption tracks"
+  }
+}

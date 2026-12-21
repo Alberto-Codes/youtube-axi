@@ -1,0 +1,22 @@
+{
+  "_fixture": {
+    "recorded": "2026-11-13",
+    "yt_dlp": "2026.10.26",
+    "command": [
+      "yt-dlp",
+      "--ignore-config",
+      "--no-progress",
+      "-J",
+      "--flat-playlist",
+      "--",
+      "ytsearch5:zzqmplkvwjx zzqmplkvwjx nnbxqvlkzz 9w3p1"
+    ],
+    "note": "trimmed to the fields that search reads"
+  },
+  "_type": "playlist",
+  "id": "zzqmplkvwjx zzqmplkvwjx nnbxqvlkzz 9w3p1",
+  "title": "zzqmplkvwjx zzqmplkvwjx nnbxqvlkzz 9w3p1",
+  "extractor": "youtube:search",
+  "playlist_count": 0,
+  "entries": []
+}

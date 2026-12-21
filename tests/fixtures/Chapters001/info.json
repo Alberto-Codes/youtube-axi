@@ -1,0 +1,1468 @@
+{
+  "id": "Chapters001",
+  "title": "How We Rest the Dough Between Folds",
+  "formats": [
+    {
+      "format_id": "sb2",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L0/default.jpg",
+      "width": 48,
+      "height": 27,
+      "fps": 0.1466275659824047,
+      "rows": 10,
+      "columns": 10,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L0/default.jpg",
+          "duration": 682.0
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "tbr": null,
+      "resolution": "48x27",
+      "aspect_ratio": 1.78,
+      "filesize_approx": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb2 - 48x27 (storyboard)"
+    },
+    {
+      "format_id": "sb1",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L1/M$M.jpg",
+      "width": 80,
+      "height": 45,
+      "fps": 0.20234604105571846,
+      "rows": 10,
+      "columns": 10,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L1/M0.jpg",
+          "duration": 494.2028985507247
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L1/M1.jpg",
+          "duration": 187.79710144927532
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "tbr": null,
+      "resolution": "80x45",
+      "aspect_ratio": 1.78,
+      "filesize_approx": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb1 - 80x45 (storyboard)"
+    },
+    {
+      "format_id": "sb0",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M$M.jpg",
+      "width": 160,
+      "height": 90,
+      "fps": 0.20234604105571846,
+      "rows": 5,
+      "columns": 5,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M0.jpg",
+          "duration": 123.55072463768117
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M1.jpg",
+          "duration": 123.55072463768117
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M2.jpg",
+          "duration": 123.55072463768117
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M3.jpg",
+          "duration": 123.55072463768117
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M4.jpg",
+          "duration": 123.55072463768117
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters001/storyboard3_L2/M5.jpg",
+          "duration": 64.24637681159413
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "tbr": null,
+      "resolution": "160x90",
+      "aspect_ratio": 1.78,
+      "filesize_approx": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb0 - 160x90 (storyboard)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 11037384,
+      "format_id": "140-drc",
+      "format_note": "English (US) original (default), medium, DRC",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 2.5,
+      "has_drm": false,
+      "tbr": 129.481,
+      "filesize_approx": 11037381,
+      "width": null,
+      "language": "en-US",
+      "language_preference": 10,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-drc",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.481,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-drc - audio only (English (US) original (default), medium, DRC)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 8591821,
+      "format_id": "251-drc",
+      "format_note": "English (US) original (default), medium, DRC",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 2.5,
+      "has_drm": false,
+      "tbr": 100.795,
+      "filesize_approx": 8591778,
+      "width": null,
+      "language": "en-US",
+      "language_preference": 10,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-drc",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 100.795,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-drc - audio only (English (US) original (default), medium, DRC)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 11038290,
+      "format_id": "140-0",
+      "format_note": "French (FR), medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.482,
+      "filesize_approx": 11038227,
+      "width": null,
+      "language": "fr-FR",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-0",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.482,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-0 - audio only (French (FR), medium)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 11038290,
+      "format_id": "140-1",
+      "format_note": "Italian, medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.482,
+      "filesize_approx": 11038227,
+      "width": null,
+      "language": "it",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-1",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.482,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-1 - audio only (Italian, medium)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 11038290,
+      "format_id": "140-2",
+      "format_note": "Polish, medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.482,
+      "filesize_approx": 11038227,
+      "width": null,
+      "language": "pl",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-2",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.482,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-2 - audio only (Polish, medium)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 11038290,
+      "format_id": "140-3",
+      "format_note": "Portuguese (BR), medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.482,
+      "filesize_approx": 11038227,
+      "width": null,
+      "language": "pt-BR",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-3",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.482,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-3 - audio only (Portuguese (BR), medium)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 11037384,
+      "format_id": "140-4",
+      "format_note": "English (US) original (default), medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.481,
+      "filesize_approx": 11037381,
+      "width": null,
+      "language": "en-US",
+      "language_preference": 10,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-4",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.481,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-4 - audio only (English (US) original (default), medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 11625406,
+      "format_id": "251-0",
+      "format_note": "French (FR), medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 136.376,
+      "filesize_approx": 11625389,
+      "width": null,
+      "language": "fr-FR",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-0",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 136.376,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-0 - audio only (French (FR), medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 12550413,
+      "format_id": "251-1",
+      "format_note": "Italian, medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 147.227,
+      "filesize_approx": 12550384,
+      "width": null,
+      "language": "it",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-1",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 147.227,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-1 - audio only (Italian, medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 12655832,
+      "format_id": "251-2",
+      "format_note": "Portuguese (BR), medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 148.463,
+      "filesize_approx": 12655746,
+      "width": null,
+      "language": "pt-BR",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-2",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 148.463,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-2 - audio only (Portuguese (BR), medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 12841731,
+      "format_id": "251-3",
+      "format_note": "Polish, medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 150.644,
+      "filesize_approx": 12841666,
+      "width": null,
+      "language": "pl",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-3",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 150.644,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-3 - audio only (Polish, medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 8575890,
+      "format_id": "251-4",
+      "format_note": "English (US) original (default), medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 100.608,
+      "filesize_approx": 8575838,
+      "width": null,
+      "language": "en-US",
+      "language_preference": 10,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-4",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 100.608,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-4 - audio only (English (US) original (default), medium)"
+    },
+    {
+      "asr": 44100,
+      "filesize": null,
+      "format_id": "18",
+      "format_note": "360p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": 2,
+      "height": 360,
+      "quality": 6.0,
+      "has_drm": false,
+      "tbr": 407.912,
+      "filesize_approx": 34771744,
+      "width": 640,
+      "language": "en",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "mp4",
+      "vcodec": "avc1.42001E",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": "SDR",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=18",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "vbr": null,
+      "abr": null,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "18 - 640x360 (360p)"
+    },
+    {
+      "format_id": "232",
+      "format_index": null,
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=232",
+      "manifest_url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=232",
+      "tbr": 2568.289,
+      "ext": "mp4",
+      "fps": 30.0,
+      "protocol": "m3u8_native",
+      "preference": null,
+      "quality": 8,
+      "has_drm": false,
+      "width": 1280,
+      "height": 720,
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "available_at": 1794539035,
+      "source_preference": -1,
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 2568.289,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "232 - 1280x720"
+    },
+    {
+      "asr": null,
+      "filesize": 102440500,
+      "format_id": "136",
+      "format_note": "720p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": null,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 1201.857,
+      "filesize_approx": 102440431,
+      "width": 1280,
+      "language": null,
+      "language_preference": -1,
+      "preference": null,
+      "ext": "mp4",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=136",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 1201.857,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "136 - 1280x720 (720p)"
+    },
+    {
+      "asr": null,
+      "filesize": 214828312,
+      "format_id": "137",
+      "format_note": "1080p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": null,
+      "height": 1080,
+      "quality": 9.0,
+      "has_drm": false,
+      "tbr": 2520.419,
+      "filesize_approx": 214828228,
+      "width": 1920,
+      "language": null,
+      "language_preference": -1,
+      "preference": null,
+      "ext": "mp4",
+      "vcodec": "avc1.640028",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=137",
+      "available_at": 1794539041,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 2520.419,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "137 - 1920x1080 (1080p)"
+    }
+  ],
+  "thumbnail": "https://i.ytimg.com/vi_webp/Chapters001/maxresdefault.webp",
+  "description": "The dough almost never reaches the oven without a careful rest, thanks to a sticky starter which caused a short pause at the abort timer. With the baker seeing the abort timer flashing the bench team back in the kitchen had a limited amount of time to figure out how to make the loaf ignore the erroneous draft while still performing the bake. This required tweaking preferment state in memory while the dough was resting, a delicate operation with dire consequences for failure. No pressure     .",
+  "channel_id": "UC0000KitchenBenchmark01",
+  "channel_url": "https://www.youtube.com/channel/UC0000KitchenBenchmark01",
+  "duration": 682,
+  "view_count": 1213516,
+  "average_rating": null,
+  "age_limit": 0,
+  "webpage_url": "https://www.youtube.com/watch?v=Chapters001",
+  "categories": [
+    "Science & Technology"
+  ],
+  "tags": [
+    "sourdough",
+    "kitchen fold",
+    "proofing",
+    "starter jar",
+    "bake day",
+    "crumb check",
+    "bench rest",
+    "oven spring"
+  ],
+  "playable_in_embed": true,
+  "live_status": "not_live",
+  "media_type": "video",
+  "release_timestamp": null,
+  "_format_sort_fields": [
+    "quality",
+    "res",
+    "fps",
+    "hdr:12",
+    "source",
+    "vcodec",
+    "channels",
+    "acodec",
+    "lang",
+    "proto"
+  ],
+  "automatic_captions": {
+    "en-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters001&expire=1794564235&lang=en",
+        "name": "English (Original)",
+        "impersonate": true,
+        "__yt_dlp_client": "tv_samsung"
+      }
+    ],
+    "en": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters001&expire=1794564235&lang=en",
+        "name": "English",
+        "impersonate": true,
+        "__yt_dlp_client": "tv_samsung"
+      }
+    ]
+  },
+  "subtitles": {},
+  "comment_count": 1600,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "The sticky starter jar",
+      "end_time": 36
+    },
+    {
+      "start_time": 36,
+      "title": "Feeding the culture",
+      "end_time": 105
+    },
+    {
+      "start_time": 105,
+      "title": "Reading the bubbles",
+      "end_time": 229
+    },
+    {
+      "start_time": 229,
+      "title": "The first long rest",
+      "end_time": 305
+    },
+    {
+      "start_time": 305,
+      "title": "Risks of overproofing",
+      "end_time": 362
+    },
+    {
+      "start_time": 362,
+      "title": "A new fold schedule",
+      "end_time": 451
+    },
+    {
+      "start_time": 451,
+      "title": "Shaping the tight ball",
+      "end_time": 525
+    },
+    {
+      "start_time": 525,
+      "title": "Scoring the leaf pattern",
+      "end_time": 637
+    },
+    {
+      "start_time": 637,
+      "title": "Conclusion and cooling",
+      "end_time": 682
+    }
+  ],
+  "heatmap": [
+    {
+      "start_time": 0.0,
+      "end_time": 6.82,
+      "value": 0.09623518432602418
+    },
+    {
+      "start_time": 6.82,
+      "end_time": 13.64,
+      "value": 0.02843432622094187
+    },
+    {
+      "start_time": 13.64,
+      "end_time": 20.46,
+      "value": 0.027740668100735718
+    },
+    {
+      "start_time": 20.46,
+      "end_time": 27.28,
+      "value": 0.025415451144969358
+    },
+    {
+      "start_time": 27.28,
+      "end_time": 34.1,
+      "value": 0.028533630709949475
+    },
+    {
+      "start_time": 34.1,
+      "end_time": 40.92,
+      "value": 0.043328607688603825
+    },
+    {
+      "start_time": 40.92,
+      "end_time": 47.74,
+      "value": 0.06149661848499811
+    },
+    {
+      "start_time": 47.74,
+      "end_time": 54.56,
+      "value": 0.06496043102079621
+    },
+    {
+      "start_time": 54.56,
+      "end_time": 61.38,
+      "value": 0.078615366256361
+    },
+    {
+      "start_time": 61.38,
+      "end_time": 68.2,
+      "value": 0.09987143532873761
+    },
+    {
+      "start_time": 68.2,
+      "end_time": 75.02,
+      "value": 0.0930234694158167
+    },
+    {
+      "start_time": 75.02,
+      "end_time": 81.84,
+      "value": 0.06184748943514883
+    },
+    {
+      "start_time": 81.84,
+      "end_time": 88.66,
+      "value": 0.04475660259604724
+    },
+    {
+      "start_time": 88.66,
+      "end_time": 95.48,
+      "value": 0.04479397020878512
+    },
+    {
+      "start_time": 95.48,
+      "end_time": 102.3,
+      "value": 0.07695204611310742
+    },
+    {
+      "start_time": 102.3,
+      "end_time": 109.12,
+      "value": 0.06540454653271764
+    },
+    {
+      "start_time": 109.12,
+      "end_time": 115.94,
+      "value": 0.03656973782680518
+    },
+    {
+      "start_time": 115.94,
+      "end_time": 122.76,
+      "value": 0.037894965983550286
+    },
+    {
+      "start_time": 122.76,
+      "end_time": 129.58,
+      "value": 1.0
+    },
+    {
+      "start_time": 129.58,
+      "end_time": 136.4,
+      "value": 0.0610583961844651
+    },
+    {
+      "start_time": 136.4,
+      "end_time": 143.22,
+      "value": 0.05969500172975447
+    },
+    {
+      "start_time": 143.22,
+      "end_time": 150.04,
+      "value": 0.038339515732100336
+    },
+    {
+      "start_time": 150.04,
+      "end_time": 156.86,
+      "value": 0.02633184163875569
+    },
+    {
+      "start_time": 156.86,
+      "end_time": 163.68,
+      "value": 0.03003918338095468
+    },
+    {
+      "start_time": 163.68,
+      "end_time": 170.5,
+      "value": 0.03626615989804651
+    },
+    {
+      "start_time": 170.5,
+      "end_time": 177.32,
+      "value": 0.0382389666898982
+    },
+    {
+      "start_time": 177.32,
+      "end_time": 184.14,
+      "value": 0.03575561393617169
+    },
+    {
+      "start_time": 184.14,
+      "end_time": 190.96,
+      "value": 0.03443570517812718
+    },
+    {
+      "start_time": 190.96,
+      "end_time": 197.78,
+      "value": 0.03496028628817705
+    },
+    {
+      "start_time": 197.78,
+      "end_time": 204.6,
+      "value": 0.026588045126754428
+    },
+    {
+      "start_time": 204.6,
+      "end_time": 211.42,
+      "value": 0.026048358785408978
+    },
+    {
+      "start_time": 211.42,
+      "end_time": 218.24,
+      "value": 0.028834393854847623
+    },
+    {
+      "start_time": 218.24,
+      "end_time": 225.06,
+      "value": 0.028404522855190045
+    },
+    {
+      "start_time": 225.06,
+      "end_time": 231.88,
+      "value": 0.02945178916715233
+    },
+    {
+      "start_time": 231.88,
+      "end_time": 238.7,
+      "value": 0.02867778951642591
+    },
+    {
+      "start_time": 238.7,
+      "end_time": 245.52,
+      "value": 0.026477915738933357
+    },
+    {
+      "start_time": 245.52,
+      "end_time": 252.34,
+      "value": 0.02709992869252991
+    },
+    {
+      "start_time": 252.34,
+      "end_time": 259.16,
+      "value": 0.04318399913704775
+    },
+    {
+      "start_time": 259.16,
+      "end_time": 265.98,
+      "value": 0.06830463462808596
+    },
+    {
+      "start_time": 265.98,
+      "end_time": 272.8,
+      "value": 0.07377365110992104
+    },
+    {
+      "start_time": 272.8,
+      "end_time": 279.62,
+      "value": 0.0465307228676286
+    },
+    {
+      "start_time": 279.62,
+      "end_time": 286.44,
+      "value": 0.03900866662257872
+    },
+    {
+      "start_time": 286.44,
+      "end_time": 293.26,
+      "value": 0.02461287717323462
+    },
+    {
+      "start_time": 293.26,
+      "end_time": 300.08,
+      "value": 0.01872664071066329
+    },
+    {
+      "start_time": 300.08,
+      "end_time": 306.9,
+      "value": 0.022251308408272333
+    },
+    {
+      "start_time": 306.9,
+      "end_time": 313.72,
+      "value": 0.03626716019313744
+    },
+    {
+      "start_time": 313.72,
+      "end_time": 320.54,
+      "value": 0.06347990123551525
+    },
+    {
+      "start_time": 320.54,
+      "end_time": 327.36,
+      "value": 0.06435984299228677
+    },
+    {
+      "start_time": 327.36,
+      "end_time": 334.18,
+      "value": 0.03530469021425154
+    },
+    {
+      "start_time": 334.18,
+      "end_time": 341.0,
+      "value": 0.024891331411337397
+    },
+    {
+      "start_time": 341.0,
+      "end_time": 347.82,
+      "value": 0.026416068036257005
+    },
+    {
+      "start_time": 347.82,
+      "end_time": 354.64,
+      "value": 0.049895296825335944
+    },
+    {
+      "start_time": 354.64,
+      "end_time": 361.46,
+      "value": 0.07764788704779495
+    },
+    {
+      "start_time": 361.46,
+      "end_time": 368.28,
+      "value": 0.07258832468984677
+    },
+    {
+      "start_time": 368.28,
+      "end_time": 375.1,
+      "value": 0.028108629363912854
+    },
+    {
+      "start_time": 375.1,
+      "end_time": 381.92,
+      "value": 0.02330987262680426
+    },
+    {
+      "start_time": 381.92,
+      "end_time": 388.74,
+      "value": 0.01826937403227508
+    },
+    {
+      "start_time": 388.74,
+      "end_time": 395.56,
+      "value": 0.016539925853863036
+    },
+    {
+      "start_time": 395.56,
+      "end_time": 402.38,
+      "value": 0.016237131101880988
+    },
+    {
+      "start_time": 402.38,
+      "end_time": 409.2,
+      "value": 0.015135255656756944
+    },
+    {
+      "start_time": 409.2,
+      "end_time": 416.02,
+      "value": 0.007556721510197142
+    },
+    {
+      "start_time": 416.02,
+      "end_time": 422.84,
+      "value": 0.006030891539480471
+    },
+    {
+      "start_time": 422.84,
+      "end_time": 429.66,
+      "value": 0.0064210027478300005
+    },
+    {
+      "start_time": 429.66,
+      "end_time": 436.48,
+      "value": 0.007785033049032539
+    },
+    {
+      "start_time": 436.48,
+      "end_time": 443.3,
+      "value": 0.010652882951838557
+    },
+    {
+      "start_time": 443.3,
+      "end_time": 450.12,
+      "value": 0.018188055469340415
+    },
+    {
+      "start_time": 450.12,
+      "end_time": 456.94,
+      "value": 0.02672178613125673
+    },
+    {
+      "start_time": 456.94,
+      "end_time": 463.76,
+      "value": 0.029251152459165968
+    },
+    {
+      "start_time": 463.76,
+      "end_time": 470.58,
+      "value": 0.01546003751517565
+    },
+    {
+      "start_time": 470.58,
+      "end_time": 477.4,
+      "value": 0.012798128210605572
+    },
+    {
+      "start_time": 477.4,
+      "end_time": 484.22,
+      "value": 0.010556788712192533
+    },
+    {
+      "start_time": 484.22,
+      "end_time": 491.04,
+      "value": 0.009322036858710673
+    },
+    {
+      "start_time": 491.04,
+      "end_time": 497.86,
+      "value": 0.011519654156579502
+    },
+    {
+      "start_time": 497.86,
+      "end_time": 504.68,
+      "value": 0.01580540296521351
+    },
+    {
+      "start_time": 504.68,
+      "end_time": 511.5,
+      "value": 0.01964999062184581
+    },
+    {
+      "start_time": 511.5,
+      "end_time": 518.32,
+      "value": 0.030906036005063493
+    },
+    {
+      "start_time": 518.32,
+      "end_time": 525.14,
+      "value": 0.04911932372421695
+    },
+    {
+      "start_time": 525.14,
+      "end_time": 531.96,
+      "value": 0.04817485130274226
+    },
+    {
+      "start_time": 531.96,
+      "end_time": 538.78,
+      "value": 0.011795293610821756
+    },
+    {
+      "start_time": 538.78,
+      "end_time": 545.6,
+      "value": 0.010341872597927522
+    },
+    {
+      "start_time": 545.6,
+      "end_time": 552.42,
+      "value": 0.009954715749497713
+    },
+    {
+      "start_time": 552.42,
+      "end_time": 559.24,
+      "value": 0.0047368586319664245
+    },
+    {
+      "start_time": 559.24,
+      "end_time": 566.06,
+      "value": 0.0034123981435469127
+    },
+    {
+      "start_time": 566.06,
+      "end_time": 572.88,
+      "value": 0.0037212295600893334
+    },
+    {
+      "start_time": 572.88,
+      "end_time": 579.7,
+      "value": 0.0052626145071812255
+    },
+    {
+      "start_time": 579.7,
+      "end_time": 586.52,
+      "value": 0.009612479129453573
+    },
+    {
+      "start_time": 586.52,
+      "end_time": 593.34,
+      "value": 0.012516277621728944
+    },
+    {
+      "start_time": 593.34,
+      "end_time": 600.16,
+      "value": 0.013845658166235234
+    },
+    {
+      "start_time": 600.16,
+      "end_time": 606.98,
+      "value": 0.00810962880603898
+    },
+    {
+      "start_time": 606.98,
+      "end_time": 613.8,
+      "value": 0.005168195180245596
+    },
+    {
+      "start_time": 613.8,
+      "end_time": 620.62,
+      "value": 0.0031599981031613556
+    },
+    {
+      "start_time": 620.62,
+      "end_time": 627.44,
+      "value": 0.002110963827782544
+    },
+    {
+      "start_time": 627.44,
+      "end_time": 634.26,
+      "value": 0.0020764962953858067
+    },
+    {
+      "start_time": 634.26,
+      "end_time": 641.08,
+      "value": 0.0033536560081877487
+    },
+    {
+      "start_time": 641.08,
+      "end_time": 647.9,
+      "value": 0.005609895250920321
+    },
+    {
+      "start_time": 647.9,
+      "end_time": 654.72,
+      "value": 0.008742222400345398
+    },
+    {
+      "start_time": 654.72,
+      "end_time": 661.54,
+      "value": 0.0061660127961237435
+    },
+    {
+      "start_time": 661.54,
+      "end_time": 668.36,
+      "value": 0.0011395493497696136
+    },
+    {
+      "start_time": 668.36,
+      "end_time": 675.18,
+      "value": 0.0
+    },
+    {
+      "start_time": 675.18,
+      "end_time": 682.0,
+      "value": 0.20239236156988932
+    }
+  ],
+  "like_count": 28825,
+  "channel": "Nia Brooks",
+  "channel_follower_count": 1870000,
+  "creators": null,
+  "channel_is_verified": true,
+  "uploader": "Nia Brooks",
+  "uploader_id": "@nia-brooks-kitchen",
+  "uploader_url": "https://www.youtube.com/@nia-brooks-kitchen",
+  "upload_date": "20170831",
+  "timestamp": 1504198713,
+  "availability": "public",
+  "original_url": "Chapters001",
+  "webpage_url_basename": "watch",
+  "webpage_url_domain": "youtube.com",
+  "extractor": "youtube",
+  "extractor_key": "Youtube",
+  "playlist": null,
+  "playlist_index": null,
+  "display_id": "Chapters001",
+  "fulltitle": "How We Rest the Dough Between Folds",
+  "duration_string": "11:22",
+  "release_year": null,
+  "is_live": false,
+  "was_live": false,
+  "_has_drm": null,
+  "epoch": 1794539036,
+  "format": "399 - 1920x1080 (1080p)+251-4 - audio only (English (US) original (default), medium)",
+  "format_id": "399+251-4",
+  "ext": "webm",
+  "protocol": "https+https",
+  "language": "en-US",
+  "format_note": "1080p+English (US) original (default), medium",
+  "filesize_approx": 80158395,
+  "tbr": 940.432,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "dynamic_range": "SDR",
+  "vcodec": "av01.0.08M.08",
+  "vbr": 839.824,
+  "stretched_ratio": null,
+  "aspect_ratio": 1.78,
+  "acodec": "opus",
+  "abr": 100.608,
+  "asr": 48000,
+  "audio_channels": 2,
+  "_type": "video",
+  "_version": {
+    "version": "2026.10.26",
+    "current_git_head": null,
+    "release_git_head": "c91f8de0bfb3577894abad716eaaa01659e6bd14",
+    "repository": "yt-dlp/yt-dlp"
+  },
+  "_fixture": {
+    "trimmed": "formats (storyboards and itags 136,137,140,18,232,251), caption tracks (json3 only; automatic: en only), thumbnails",
+    "automatic_caption_languages": 157,
+    "stream_formats": 71,
+    "role": "chapters, heatmap, comments that cite timestamps, automatic captions",
+    "recorded": "2026-11-12",
+    "yt_dlp": "2026.10.26"
+  }
+}

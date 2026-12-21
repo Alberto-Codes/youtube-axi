@@ -1,0 +1,421 @@
+{
+ "id": "Chapters003",
+ "source": "constructed comments, not recorded from YouTube",
+ "comment_count": 69,
+ "comments": [
+  {
+   "parent": "root",
+   "author": "@viewer-example-101",
+   "like_count": 174,
+   "text": "Clear comparison of the joint schemes."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-102",
+   "like_count": 70,
+   "text": "The elbow slide was the money shot."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-103",
+   "like_count": 19,
+   "text": "I wish every talk showed the reseat path this clearly."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-104",
+   "like_count": 19,
+   "text": "Bookmarking the collar diagram."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-105",
+   "like_count": 0,
+   "text": "That shim table deserves a paper of its own."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-106",
+   "like_count": 2,
+   "text": "Funny bit about the leftover grit on the side 😅"
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-107",
+   "like_count": 0,
+   "text": "The meter-draw numbers surprised me."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-108",
+   "like_count": 5,
+   "text": "Please publish the checklist from the demo."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-109",
+   "like_count": 14,
+   "text": "Good warning about eval contamination."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-110",
+   "like_count": 1,
+   "text": "The 4-bit vs 8-bit section was balanced."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-111",
+   "like_count": 1,
+   "text": "I paused to copy the formula for active params."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-112",
+   "like_count": 0,
+   "text": "Hardware limits make the software story make sense."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-113",
+   "like_count": 2,
+   "text": "Loved the live plot of tokens per second."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-114",
+   "like_count": 3,
+   "text": "The audience question about batching was sharp."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-115",
+   "like_count": 0,
+   "text": "This convinced me to retry a smaller quant."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-116",
+   "like_count": 0,
+   "text": "The latency-vs-quality chart is going in our wiki."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-117",
+   "like_count": 0,
+   "text": "You explained MoE routing without the usual fog."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-118",
+   "like_count": 2,
+   "text": "The aside on kernel fusion helped."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-119",
+   "like_count": 0,
+   "text": "Which analyzer window are you using at 14:34 on the model internals?"
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-120",
+   "like_count": 0,
+   "text": "I came for benchmarks and left with intuition."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-121",
+   "like_count": 0,
+   "text": "Solid talk — thanks for the open links."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-122",
+   "like_count": 0,
+   "text": "The demo really picks up at 14:48 when the plot spikes."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-123",
+   "like_count": 0,
+   "text": "14:17 — do they still ship 2-bit packs in that stack?"
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-124",
+   "like_count": 1,
+   "text": "The smoke test on the small GPU was brave."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-125",
+   "like_count": 1,
+   "text": "Chapter on calibration was denser than I expected."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-126",
+   "like_count": 0,
+   "text": "Emoji reaction from the front row was earned 🔥"
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-127",
+   "like_count": 0,
+   "text": "The failure case at high context length was honest."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-128",
+   "like_count": 0,
+   "text": "Please do a part two on speculative decoding."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-129",
+   "like_count": 1,
+   "text": "Clear audio even when the fan spun up."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-130",
+   "like_count": 0,
+   "text": "I annotated every slide in the recording."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-131",
+   "like_count": 0,
+   "text": "The joke about secret bits landed well."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-132",
+   "like_count": 3,
+   "text": "Useful reminder that FLOPs ≠ tokens out."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-133",
+   "like_count": 0,
+   "text": "The tooling shout-out was appreciated."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-134",
+   "like_count": 2,
+   "text": "I finally understand why they pad that tensor."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-135",
+   "like_count": 0,
+   "text": "Great pacing between theory and demo."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-136",
+   "like_count": 0,
+   "text": "The Q&A about licensing was careful."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-137",
+   "like_count": 0,
+   "text": "Shared with our inference team immediately."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-138",
+   "like_count": 0,
+   "text": "8:00 fewer tokens per second for a much larger base model? Yes please for the quality trade."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-139",
+   "like_count": 0,
+   "text": "The wall-clock comparison beat the FLOP one."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-140",
+   "like_count": 0,
+   "text": "Non-ASCII note: très utile pour notre labo."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-114",
+   "like_count": 0,
+   "text": "The sparse update example clarified a lot."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-141",
+   "like_count": 0,
+   "text": "I rewatched the kernel section twice."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-142",
+   "like_count": 0,
+   "text": "Good call-out on measurement bias."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-143",
+   "like_count": 0,
+   "text": "The diagram of the decode loop is clean."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-144",
+   "like_count": 4,
+   "text": "Thanks for naming the exact commit hash."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-145",
+   "like_count": 3,
+   "text": "The overflow bug story was a gift."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-146",
+   "like_count": 1,
+   "text": "I like how you separated marketing from meters."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-147",
+   "like_count": 0,
+   "text": "The 日本語での短いまとめも助かりました。"
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-148",
+   "like_count": 0,
+   "text": "Calibration drift section — chef's kiss."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-149",
+   "like_count": 1,
+   "text": "Please keep publishing these deep dives."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-150",
+   "like_count": 0,
+   "text": "The comparison to an older stack aged well."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-151",
+   "like_count": 2,
+   "text": "Audience energy stayed high the whole time."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-152",
+   "like_count": 1,
+   "text": "The note on thermal throttling was practical."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-153",
+   "like_count": 0,
+   "text": "I forked the sample repo during the talk."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-154",
+   "like_count": 0,
+   "text": "Clear takeaway slides at the end."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-155",
+   "like_count": 0,
+   "text": "The tiny model baseline was the right control."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-156",
+   "like_count": 1,
+   "text": "You made a dry topic feel urgent."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-157",
+   "like_count": 0,
+   "text": "The live fail-and-fix moment was educational."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-158",
+   "like_count": 0,
+   "text": "Saving the ampere-hour joke for standup."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-132",
+   "like_count": 1,
+   "text": "The profile trace overlay helped beginners."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-159",
+   "like_count": 0,
+   "text": "More talks with raw meters, please."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-160",
+   "like_count": 1,
+   "text": "The wrap-up checklist is going on our wall."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-161",
+   "like_count": 0,
+   "text": "I disagreed on one metric and still learned."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-162",
+   "like_count": 0,
+   "text": "Excellent moderation of the last questions."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-163",
+   "like_count": 0,
+   "text": "The link to the issue tracker was helpful."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-164",
+   "like_count": 0,
+   "text": "A model for how to demo without hype."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-165",
+   "like_count": 0,
+   "text": "The quiet slide with just numbers hit hard."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-166",
+   "like_count": 0,
+   "text": "Thanks — this will shape our next spike."
+  },
+  {
+   "parent": "root",
+   "author": "@viewer-example-167",
+   "like_count": 0,
+   "text": "The encore tip about warmup runs saved us."
+  }
+ ]
+}

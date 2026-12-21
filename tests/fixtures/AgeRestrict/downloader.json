@@ -1,0 +1,16 @@
+{
+ "case": "age-restricted, metadata and some formats without sign-in",
+ "recorded": "2026-11-12",
+ "yt_dlp": "2026.10.26",
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--",
+  "AgeRestrict"
+ ],
+ "exit_code": 0,
+ "stderr": ""
+}

@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Fail when the command list of the docs differs from the commands of the tool.
+
+The commands of the tool come from its registry, ``NAMES`` of
+``youtube_axi.cli.commands``. Two places in the docs must agree with it:
+the table of docs/reference/commands.md, section "Command list", and each
+``commands[<n>]: ...`` line of an output example below docs/ or in README.md.
+"""
+
+import re
+import sys
+from pathlib import Path
+
+from youtube_axi.cli.commands import NAMES
+
+root = Path(__file__).resolve().parents[1]
+reference = root / "docs/reference/commands.md"
+expected = f"commands[{len(NAMES)}]: {','.join(NAMES)}"
+row = re.compile(r"^\| `youtube-axi ([a-z][a-z ]*?)(?: [<\[-].*)?` \|")
+problems = []
+
+text = reference.read_text() if reference.is_file() else ""
+section = text.partition("\n## Command list\n")[2].partition("\n## ")[0]
+listed = [m.group(1) for line in section.splitlines() if (m := row.match(line))]
+problems += [f"the command list has no row for `{n}`" for n in NAMES if n not in listed]
+problems += [
+    f"the command list has `{n}`, a command that the tool does not have"
+    for n in listed
+    if n not in NAMES
+]
+
+for path in sorted([*root.glob("docs/**/*.md"), root / "README.md"]):
+    if not path.is_file():
+        continue
+    for number, line in enumerate(path.read_text().splitlines(), 1):
+        stripped = line.strip()
+        if stripped.startswith("commands[") and stripped != expected:
+            name = path.relative_to(root)
+            problems.append(f"{name}:{number} has `{stripped}`, not `{expected}`")
+
+if problems:
+    sys.exit("\n".join(["the docs do not agree with the commands of the tool:", *problems]))

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Run the local gates. `scripts/check fast` runs only the static checks.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+uv lock --check
+uv sync --locked
+uv run --locked scripts/generate-skill --check
+uv run --locked scripts/check-docs
+uv run --locked ruff check .
+uv run --locked ruff format --check .
+uv run --locked python scripts/check_loc.py src
+uv run --locked ty check
+uv run --locked docvet check --all
+uv run --locked lint-imports
+uv run --locked yamllint .pre-commit-config.yaml .yamllint.yml
+if [[ "${1:-all}" == "fast" ]]; then
+    exit 0
+fi
+uv run --locked pytest --cov --cov-report=term-missing
+uv build --no-sources

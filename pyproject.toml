@@ -1,0 +1,161 @@
+[project]
+name = "youtube-axi"
+version = "0.1.0"
+description = "AXI agent CLI that lets an agent read a YouTube video in small steps"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Alberto-Codes", email = "alberto.codes.dev@gmail.com" }]
+keywords = ["youtube", "transcript", "captions", "agent", "cli", "axi", "yt-dlp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Multimedia :: Video",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Alberto-Codes/youtube-axi"
+Repository = "https://github.com/Alberto-Codes/youtube-axi"
+Issues = "https://github.com/Alberto-Codes/youtube-axi/issues"
+
+[project.scripts]
+youtube-axi = "youtube_axi.entry:main"
+
+[build-system]
+requires = ["uv_build==0.13.6"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["ruff", "ty", "pytest", "pytest-cov", "docvet", "import-linter", "yamllint", "pre-commit"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+exclude = [".venv", "__pycache__", "*.egg-info"]
+
+[tool.ruff.lint]
+extend-select = [
+    "E402",
+    "E501",
+    "I",
+    "D",
+    "B",
+    "SIM",
+    "UP",
+    "RUF",
+    "PL",
+    "C901",
+    "TRY",
+    "PERF",
+    "S",
+    "G",
+]
+ignore = [
+    "TRY003",  # long messages in raises — validation errors carry context
+]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 12
+
+[tool.ruff.lint.pylint]
+max-args = 7
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 100
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = [
+    "S101",
+    "D100",
+    "D101",
+    "D102",
+    "D103",
+    "D104",
+    "PLR2004",  # magic values are the point of test assertions
+]
+"tests/test_cli.py" = [
+    "S603",  # runs the console script and Python with a list argv, never a shell
+]
+"tests/test_hooks.py" = [
+    "S603",  # runs the installed tool and its hook with a list argv, never a shell
+]
+"tests/test_install.py" = [
+    "S603",  # runs scripts/install and the installed tool with a list argv
+]
+"tests/test_skill.py" = [
+    "S603",  # runs scripts/generate-skill with a list argv, never a shell
+]
+"src/youtube_axi/entry.py" = [
+    "PLC0415",  # the lazy import keeps the --version fast path
+    "S603",  # starts this Python again in UTF-8 mode with a list argv, never a shell
+]
+"src/youtube_axi/adapters/programs.py" = [
+    "S603",  # runs a program found on PATH with a list argv, never a shell
+]
+"src/youtube_axi/adapters/downloader.py" = [
+    "S310",  # the scheme is checked before the call; the rule cannot see it
+]
+"scripts/record_fixtures.py" = [
+    "S603",  # runs yt-dlp with a list argv, never a shell
+    "S310",  # the scheme is checked before the call; the rule cannot see it
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["youtube_axi"]
+
+[tool.ruff.format]
+quote-style = "double"
+docstring-code-format = true
+
+[tool.ty.environment]
+python-version = "3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+
+[tool.coverage.run]
+branch = true
+source = ["youtube_axi"]
+patch = ["subprocess"]
+[tool.coverage.report]
+show_missing = true
+fail_under = 90
+
+[tool.coverage.paths]
+source = ["src/youtube_axi", "*/site-packages/youtube_axi"]
+
+[tool.importlinter]
+root_package = "youtube_axi"
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "Hexagonal dependency direction"
+type = "layers"
+layers = ["youtube_axi.skill", "youtube_axi.cli", "youtube_axi.adapters", "youtube_axi.application", "youtube_axi.ports", "youtube_axi.domain"]
+
+[[tool.importlinter.contracts]]
+name = "Domain is IO-free"
+type = "forbidden"
+source_modules = ["youtube_axi.domain"]
+forbidden_modules = ["os", "pathlib", "io", "json", "tomllib", "subprocess", "socket", "shutil", "urllib", "http", "time", "sqlite3", "tempfile"]
+
+[tool.docvet]
+fail-on = ["presence", "enrichment", "freshness", "coverage"]
+warn-on = []
+exclude = ["tests", "scripts"]
+[tool.docvet.enrichment]
+require-examples = []
+require-cross-references = false

@@ -1,0 +1,198 @@
+{
+ "text": " Greetings, this is Nia Brooks speaking from the kitchen bench. Please check the proofing shelf notes beside the warm oven door. Mark the dough length on the slate before the next fold begins. Across several decades baking taught me patience with slow dough. Sticky preferment moments arrive when the jar looks sleepy and flat. Brunch service feels high stakes when guests arrive before noon. Moments where the starter stalls still beat a collapsed crumb disaster. On a rainy festival morning we still joke about an old family bake date. Steam can abort the crust plan if the lid stays closed too long. Keep a short memory of fold times on the kitchen card near the scale. Fans abort the rise when a draft hits the bowl from the door. That is the whole quiet kitchen loop for this recording session.",
+ "segments": [
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 0.0,
+   "end": 6.4,
+   "text": " Greetings, this is Nia Brooks speaking from the kitchen bench.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 6.4,
+   "end": 18.0,
+   "text": " Please check the proofing shelf notes beside the warm oven door.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 18.0,
+   "end": 28.0,
+   "text": " Mark the dough length on the slate before the next fold begins.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 28.0,
+   "end": 40.0,
+   "text": " Across several decades baking taught me patience with slow dough.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 40.0,
+   "end": 52.0,
+   "text": " Sticky preferment moments arrive when the jar looks sleepy and flat.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 52.0,
+   "end": 64.0,
+   "text": " Brunch service feels high stakes when guests arrive before noon.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 64.0,
+   "end": 76.0,
+   "text": " Moments where the starter stalls still beat a collapsed crumb disaster.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 8,
+   "seek": 0,
+   "start": 76.0,
+   "end": 90.0,
+   "text": " On a rainy festival morning we still joke about an old family bake date.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 9,
+   "seek": 0,
+   "start": 90.0,
+   "end": 110.0,
+   "text": " Steam can abort the crust plan if the lid stays closed too long.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 10,
+   "seek": 0,
+   "start": 110.0,
+   "end": 130.0,
+   "text": " Keep a short memory of fold times on the kitchen card near the scale.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 11,
+   "seek": 0,
+   "start": 130.0,
+   "end": 150.0,
+   "text": " Fans abort the rise when a draft hits the bowl from the door.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 12,
+   "seek": 0,
+   "start": 150.0,
+   "end": 160.0,
+   "text": " That is the whole quiet kitchen loop for this recording session.",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.21,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.004,
+   "words": null,
+   "temperature": 0.0
+  }
+ ],
+ "language": "en"
+}

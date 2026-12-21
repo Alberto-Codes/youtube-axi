@@ -1,0 +1,30 @@
+{
+  "label": "Output of the reference TOON encoder, recorded once with Node; the tests do not run it",
+  "encoder": "@toon-format/toon 4.4.0",
+  "specification": "TOON 4.4 (2026-10-08)",
+  "recorded": "2026-11-13",
+  "command": "encode(input) of @toon-format/toon 4.4.0 with the default options, run with Node 26.13.1 after npm install @toon-format/toon@4.4.0",
+  "input": {
+    "title": "esc\u001b[0m nul\u0000 bel\u0007 us\u001f tab\t lf\n cr\r",
+    "del": "del",
+    "quote": "say \"hi\" \\ c:d",
+    "help": [
+      "youtube-axi --help",
+      "a, b",
+      "Run `youtube-axi video <url> --full` to see all"
+    ],
+    "examples": [],
+    "rows": [
+      {
+        "time": "0:08",
+        "text": "bell\u0007"
+      },
+      {
+        "time": "1:00",
+        "text": "plain"
+      }
+    ],
+    "hits": []
+  },
+  "output": "title: \"esc\\u001b[0m nul\\u0000 bel\\u0007 us\\u001f tab\\t lf\\n cr\\r\"\ndel: del\nquote: \"say \\\"hi\\\" \\\\ c:d\"\nhelp[3]: youtube-axi --help,\"a, b\",Run `youtube-axi video <url> --full` to see all\nexamples: []\nrows[2]{time,text}:\n  \"0:08\",\"bell\\u0007\"\n  \"1:00\",plain\nhits: []"
+}

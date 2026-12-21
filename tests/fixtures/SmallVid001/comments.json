@@ -1,0 +1,52 @@
+{
+ "id": "SmallVid001",
+ "extractor_args": "youtube:comment_sort=top;max_comments=20,all,0",
+ "comment_count": 3,
+ "comments": [
+  {
+   "id": "Ugexampl0000000500AaABAg",
+   "parent": "root",
+   "text": "Sample top-level note from the uploader.",
+   "like_count": 0,
+   "author_id": "UCexampleuploader0000001",
+   "author": "@uploader-example-01",
+   "author_is_uploader": true,
+   "author_is_verified": false,
+   "author_url": "https://www.youtube.com/@uploader-example-01",
+   "is_favorited": false,
+   "_time_text": "10 months ago",
+   "timestamp": 1768262400,
+   "is_pinned": false
+  },
+  {
+   "id": "Ugexampl0000000501AaABAg",
+   "parent": "root",
+   "text": "Second top-level note for the fixture.",
+   "like_count": 0,
+   "author_id": "UCexampleuploader0000001",
+   "author": "@uploader-example-01",
+   "author_is_uploader": true,
+   "author_is_verified": false,
+   "author_url": "https://www.youtube.com/@uploader-example-01",
+   "is_favorited": false,
+   "_time_text": "10 months ago",
+   "timestamp": 1768262400,
+   "is_pinned": false
+  },
+  {
+   "id": "Ugexampl0000000502AaABAg",
+   "parent": "root",
+   "text": "Fixture probe.",
+   "like_count": 0,
+   "author_id": "UCexampleuploader0000001",
+   "author": "@uploader-example-01",
+   "author_is_uploader": true,
+   "author_is_verified": false,
+   "author_url": "https://www.youtube.com/@uploader-example-01",
+   "is_favorited": false,
+   "_time_text": "10 months ago",
+   "timestamp": 1768262400,
+   "is_pinned": false
+  }
+ ]
+}

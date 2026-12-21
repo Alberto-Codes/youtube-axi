@@ -1,0 +1,17 @@
+{
+ "case": "a premiere that has not started",
+ "recorded": "not recorded: made by hand on 2026-11-13",
+ "source": "The message form of yt-dlp 2026.10.26. ExtractorError writes '[youtube] <id>: <reason>'. When a video has no format, extractor/youtube/_video.py gives the playability reason of YouTube to raise_no_formats.",
+ "yt_dlp": "2026.10.26",
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--",
+  "Upcoming004"
+ ],
+ "exit_code": 1,
+ "stderr": "ERROR: [youtube] Upcoming004: Premieres in 2 days\n"
+}

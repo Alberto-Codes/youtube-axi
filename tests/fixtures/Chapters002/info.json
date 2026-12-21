@@ -1,0 +1,92 @@
+{
+  "_fixture": {
+    "role": "10 chapters, manual en-US captions with punctuation; chapter 3 starts in the middle of a sentence",
+    "recorded": "copied from a cache on 2026-11-13",
+    "trimmed": "formats (none), description (first 300 chars), caption URLs (only the parameters v, lang, tlang, kind, name, fmt and expire), caption keys (en-US and en-orig, json3 only)"
+  },
+  "automatic_captions": {
+    "en-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters002&expire=1794576662&lang=en",
+        "name": "English (Original)"
+      }
+    ]
+  },
+  "channel": "Quiet Desk Workshop",
+  "channel_id": "UC0000QuietDeskWork00004",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Opening notes",
+      "end_time": 39
+    },
+    {
+      "start_time": 39,
+      "title": "Pond habit recap",
+      "end_time": 75
+    },
+    {
+      "start_time": 75,
+      "title": "What the quiet edge is",
+      "end_time": 169
+    },
+    {
+      "start_time": 169,
+      "title": "Pump or willow: what matters more?",
+      "end_time": 233
+    },
+    {
+      "start_time": 233,
+      "title": "Weekend pond benchmark",
+      "end_time": 352
+    },
+    {
+      "start_time": 352,
+      "title": "Pond care: everything is a habit",
+      "end_time": 409
+    },
+    {
+      "start_time": 409,
+      "title": "Marsh grass",
+      "end_time": 653
+    },
+    {
+      "start_time": 653,
+      "title": "Bird stone vs frog edge",
+      "end_time": 930
+    },
+    {
+      "start_time": 930,
+      "title": "Limits: rain only, basin only, quiet tests",
+      "end_time": 1043
+    },
+    {
+      "start_time": 1043,
+      "title": "Will gardens become all habits?",
+      "end_time": 1072
+    }
+  ],
+  "comment_count": 124,
+  "description": "In this video, I look at the weekend habit of tending a small pond and the introduction of a quiet edge for frogs beside the willow. \n\nGH: https://example.com/quiet-desk/pond-notes\nX post: https://example.com/x/status/2116857257245987236\n\nAlt Channel:  https://www.youtu                              ",
+  "duration": 1072,
+  "formats": [],
+  "id": "Chapters002",
+  "language": "en-US",
+  "live_status": "not_live",
+  "subtitles": {
+    "en-US": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters002&expire=1794576662&lang=en-US",
+        "name": "English (United States)"
+      }
+    ]
+  },
+  "title": "Weekend Garden Hour: Tending the Pond",
+  "upload_date": "20261103",
+  "uploader": "Quiet Desk Workshop",
+  "view_count": 208852,
+  "uploader_id": null,
+  "channel_url": null
+}

@@ -1,0 +1,9 @@
+{
+  "format_id": "sb0",
+  "width": 32,
+  "height": 18,
+  "frames": 138,
+  "source": "constructed synthetic grey levels",
+  "encoding": "zlib, then base64; one byte for each pixel, frame after frame",
+  "thumbnails": "eNrt3CERQlEARFFCoDE0wNCAEOhvMDTAoAlBg98Ag0FjaEAN6MAOszNvzulx7zTB75YAJVuAkj1AyQkCHwhcAUruEFhA4AFQ8gYoWQOU7ABKDgAlF4CSFUDJDFDyAihxAAD8NwD/DQD/DWBsDgAkjhBwkABaFLiA/h3QvwPo3wH9O8A/KOCAlhtAiQIX0L8D+ncA/TugfwfQvwMjUeCS2EBAgQvo3wEAAAAAACB3BgAAAAAAAACg6gkAAAAAAAAAAAAAAAAAAAAAAAAAADCoL6/mI+g="
+}

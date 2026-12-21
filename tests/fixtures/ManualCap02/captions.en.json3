@@ -1,0 +1,122 @@
+{
+ "wireMagic": "pb3",
+ "pens": [
+  {}
+ ],
+ "wsWinStyles": [
+  {}
+ ],
+ "wpWinPositions": [
+  {}
+ ],
+ "events": [
+  {
+   "tStartMs": 80000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ We keep the tempo soft and slow ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 85000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ We add a little light with every glow ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 88500,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ Step by step we build the show ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 125000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ The chorus loops until we know ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 128500,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ We keep the tempo soft and slow ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 170000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ We add a little light with every glow ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 173500,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ Step by step we build the show ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 210000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ The chorus loops until we know ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 213000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ We keep the tempo soft and slow ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 216000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ We add a little light with every glow ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 250000,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ Step by step we build the show ♪"
+    }
+   ]
+  },
+  {
+   "tStartMs": 253500,
+   "dDurationMs": 3000,
+   "segs": [
+    {
+     "utf8": "♪ The chorus loops until we know ♪"
+    }
+   ]
+  }
+ ]
+}

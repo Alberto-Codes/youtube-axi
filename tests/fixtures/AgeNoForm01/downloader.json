@@ -1,0 +1,16 @@
+{
+ "case": "age-restricted, no format without sign-in",
+ "recorded": "2026-11-12",
+ "yt_dlp": "2026.10.26",
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--",
+  "AgeNoForm01"
+ ],
+ "exit_code": 1,
+ "stderr": "ERROR: [youtube] AgeNoForm01: Sign in to confirm your age. This video may be inappropriate for some users. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+}

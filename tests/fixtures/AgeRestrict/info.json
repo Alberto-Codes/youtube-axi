@@ -1,0 +1,1173 @@
+{
+  "id": "AgeRestrict",
+  "title": "Crest of the Ember Vale - Trail of Ash Trailer",
+  "formats": [
+    {
+      "format_id": "sb2",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L0/default.jpg",
+      "width": 48,
+      "height": 27,
+      "fps": 0.704225352112676,
+      "rows": 10,
+      "columns": 10,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L0/default.jpg",
+          "duration": 142.0
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "tbr": null,
+      "resolution": "48x27",
+      "aspect_ratio": 1.78,
+      "filesize_approx": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb2 - 48x27 (storyboard)"
+    },
+    {
+      "format_id": "sb1",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L1/M$M.jpg",
+      "width": 80,
+      "height": 45,
+      "fps": 0.5070422535211268,
+      "rows": 10,
+      "columns": 10,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L1/M0.jpg",
+          "duration": 142.0
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "tbr": null,
+      "resolution": "80x45",
+      "aspect_ratio": 1.78,
+      "filesize_approx": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb1 - 80x45 (storyboard)"
+    },
+    {
+      "format_id": "sb0",
+      "format_note": "storyboard",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "acodec": "none",
+      "vcodec": "none",
+      "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L2/M$M.jpg",
+      "width": 160,
+      "height": 90,
+      "fps": 0.5070422535211268,
+      "rows": 5,
+      "columns": 5,
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L2/M0.jpg",
+          "duration": 49.30555555555556
+        },
+        {
+          "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L2/M1.jpg",
+          "duration": 49.30555555555556
+        },
+        {
+          "url": "https://i.ytimg.com/sb/AgeRestrict/storyboard3_L2/M2.jpg",
+          "duration": 43.388888888888886
+        }
+      ],
+      "audio_ext": "none",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 0,
+      "tbr": null,
+      "resolution": "160x90",
+      "aspect_ratio": 1.78,
+      "filesize_approx": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "sb0 - 160x90 (storyboard)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 2299039,
+      "format_id": "140-drc",
+      "format_note": "medium, DRC",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 2.5,
+      "has_drm": false,
+      "tbr": 129.532,
+      "filesize_approx": 2299031,
+      "width": null,
+      "language": "en",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140-drc",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.532,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140-drc - audio only (medium, DRC)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 2251533,
+      "format_id": "251-drc",
+      "format_note": "medium, DRC",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 2.5,
+      "has_drm": false,
+      "tbr": 126.881,
+      "filesize_approx": 2251519,
+      "width": null,
+      "language": "en",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251-drc",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 126.881,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251-drc - audio only (medium, DRC)"
+    },
+    {
+      "asr": 44100,
+      "filesize": 2299084,
+      "format_id": "140",
+      "format_note": "medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 129.534,
+      "filesize_approx": 2299066,
+      "width": null,
+      "language": "en",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "m4a",
+      "vcodec": "none",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": null,
+      "container": "m4a_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=140",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "m4a",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 129.534,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "140 - audio only (medium)"
+    },
+    {
+      "asr": 48000,
+      "filesize": 2251908,
+      "format_id": "251",
+      "format_note": "medium",
+      "source_preference": -1,
+      "fps": null,
+      "audio_channels": 2,
+      "height": null,
+      "quality": 3.0,
+      "has_drm": false,
+      "tbr": 126.902,
+      "filesize_approx": 2251891,
+      "width": null,
+      "language": "en",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "webm",
+      "vcodec": "none",
+      "acodec": "opus",
+      "dynamic_range": null,
+      "container": "webm_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=251",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "audio_ext": "webm",
+      "video_ext": "none",
+      "vbr": 0,
+      "abr": 126.902,
+      "resolution": "audio only",
+      "aspect_ratio": null,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "251 - audio only (medium)"
+    },
+    {
+      "asr": 44100,
+      "filesize": null,
+      "format_id": "18",
+      "format_note": "360p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": 2,
+      "height": 360,
+      "quality": 6.0,
+      "has_drm": false,
+      "tbr": 457.803,
+      "filesize_approx": 8125430,
+      "width": 640,
+      "language": "en",
+      "language_preference": -1,
+      "preference": null,
+      "ext": "mp4",
+      "vcodec": "avc1.42001E",
+      "acodec": "mp4a.40.2",
+      "dynamic_range": "SDR",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=18",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "vbr": null,
+      "abr": null,
+      "resolution": "640x360",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "18 - 640x360 (360p)"
+    },
+    {
+      "asr": null,
+      "filesize": 16232935,
+      "format_id": "136",
+      "format_note": "720p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": null,
+      "height": 720,
+      "quality": 8.0,
+      "has_drm": false,
+      "tbr": 914.911,
+      "filesize_approx": 16232922,
+      "width": 1280,
+      "language": null,
+      "language_preference": -1,
+      "preference": null,
+      "ext": "mp4",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=136",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 914.911,
+      "resolution": "1280x720",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "136 - 1280x720 (720p)"
+    },
+    {
+      "asr": null,
+      "filesize": 51130705,
+      "format_id": "137",
+      "format_note": "1080p",
+      "source_preference": -1,
+      "fps": 30,
+      "audio_channels": null,
+      "height": 1080,
+      "quality": 9.0,
+      "has_drm": false,
+      "tbr": 2881.8,
+      "filesize_approx": 51130696,
+      "width": 1920,
+      "language": null,
+      "language_preference": -1,
+      "preference": null,
+      "ext": "mp4",
+      "vcodec": "avc1.640028",
+      "acodec": "none",
+      "dynamic_range": "SDR",
+      "container": "mp4_dash",
+      "url": "https://rr1---sn-fixture.googlevideo.com/videoplayback?itag=137",
+      "available_at": 1794539065,
+      "downloader_options": {
+        "http_chunk_size": 10485760
+      },
+      "protocol": "https",
+      "video_ext": "mp4",
+      "audio_ext": "none",
+      "abr": 0,
+      "vbr": 2881.8,
+      "resolution": "1920x1080",
+      "aspect_ratio": 1.78,
+      "http_headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-us,en;q=0.5",
+        "Sec-Fetch-Mode": "navigate"
+      },
+      "format": "137 - 1920x1080 (1080p)"
+    }
+  ],
+  "thumbnail": "https://i.ytimg.com/vi_webp/AgeRestrict/maxresdefault.webp",
+  "description": "For more details visit:\nBuy now: http://buy.example.com/ember-vale\nFacebook: https://www.fb.com/example.embervale\nTwitter: https://twitter.com/example_embervale\nHomepage: http://example.com/ember-vale/\n\nThe game is scheduled to launch May 19, 2015 and will be available on Console One, PC and HomeDeck.\n\nAbout This Game\n\nCrest of the Ember Vale is a story-driven, next-generation open world role-playing game, set in a fantasy universe full of meaningful choices and impactful consequences. In Crest of the Ember Vale, you play as Kael of Ashford, one of a dying caste of path wardens, and embark on an epic journey in a war-ravaged world that will inevitably lead you to confront a foe darker than anything humanity has faced so far—the Ash Court.\n\n-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=\nMusic from Trail of Ash trailer : http://example.com/trail-music\nCollector's Edition UNBOXING [Official] :",
+  "channel_id": "UC0000EmberValeGames0006",
+  "channel_url": "https://www.youtube.com/channel/UC0000EmberValeGames0006",
+  "duration": 142,
+  "view_count": 5793423,
+  "average_rating": null,
+  "age_limit": 18,
+  "webpage_url": "https://www.youtube.com/watch?v=AgeRestrict",
+  "categories": [
+    "Gaming"
+  ],
+  "tags": [
+    "RPG",
+    "Show 2014",
+    "showfloor",
+    "Play Trailer",
+    "embervale",
+    "ember vale",
+    "crest of the ember vale",
+    "show trailer",
+    "show 2014 trailer",
+    "ember vale show trailer",
+    "ember vale show",
+    "embervale show",
+    "trail of ash",
+    "ash court",
+    "embervalegames",
+    "trailer",
+    "play trailer"
+  ],
+  "playable_in_embed": true,
+  "live_status": "not_live",
+  "media_type": "video",
+  "release_timestamp": null,
+  "_format_sort_fields": [
+    "quality",
+    "res",
+    "fps",
+    "hdr:12",
+    "source",
+    "vcodec",
+    "channels",
+    "acodec",
+    "lang",
+    "proto"
+  ],
+  "automatic_captions": {
+    "en": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=en",
+        "name": "English",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "en-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=en",
+        "name": "English (Original)",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ]
+  },
+  "subtitles": {
+    "ar": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=ar",
+        "name": "Arabic",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "zh-CN": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=zh-CN",
+        "name": "Chinese (China)",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "cs": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=cs",
+        "name": "Czech",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "en": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=en",
+        "name": "English",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "fr": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=fr",
+        "name": "French",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "de": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=de",
+        "name": "German",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "hu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=hu",
+        "name": "Hungarian",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "it": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=it",
+        "name": "Italian",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "ko": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=ko",
+        "name": "Korean",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "pl": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=pl",
+        "name": "Polish",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "pt-BR": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=pt-BR",
+        "name": "Portuguese (Brazil)",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "ru": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=ru",
+        "name": "Russian",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "es": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=es",
+        "name": "Spanish",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ],
+    "es-MX": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=AgeRestrict&expire=1794564258&lang=es-MX",
+        "name": "Spanish (Mexico)",
+        "impersonate": true,
+        "__yt_dlp_client": "web_embedded"
+      }
+    ]
+  },
+  "comment_count": null,
+  "chapters": null,
+  "heatmap": [
+    {
+      "start_time": 0.0,
+      "end_time": 1.42,
+      "value": 0.24054863098418366
+    },
+    {
+      "start_time": 1.42,
+      "end_time": 2.84,
+      "value": 0.24466142906284602
+    },
+    {
+      "start_time": 2.84,
+      "end_time": 4.26,
+      "value": 0.28347833633237385
+    },
+    {
+      "start_time": 4.26,
+      "end_time": 5.68,
+      "value": 0.2843831717754912
+    },
+    {
+      "start_time": 5.68,
+      "end_time": 7.1,
+      "value": 0.28796022028048435
+    },
+    {
+      "start_time": 7.1,
+      "end_time": 8.52,
+      "value": 0.2882061903960302
+    },
+    {
+      "start_time": 8.52,
+      "end_time": 9.94,
+      "value": 0.2889720174359092
+    },
+    {
+      "start_time": 9.94,
+      "end_time": 11.36,
+      "value": 0.2932457285890987
+    },
+    {
+      "start_time": 11.36,
+      "end_time": 12.78,
+      "value": 0.26554322016442616
+    },
+    {
+      "start_time": 12.78,
+      "end_time": 14.2,
+      "value": 0.25763427458943117
+    },
+    {
+      "start_time": 14.2,
+      "end_time": 15.62,
+      "value": 0.2672334870668338
+    },
+    {
+      "start_time": 15.62,
+      "end_time": 17.04,
+      "value": 0.27128679226738966
+    },
+    {
+      "start_time": 17.04,
+      "end_time": 18.46,
+      "value": 0.27875388036808213
+    },
+    {
+      "start_time": 18.46,
+      "end_time": 19.88,
+      "value": 0.3065256054628891
+    },
+    {
+      "start_time": 19.88,
+      "end_time": 21.3,
+      "value": 0.3253192906441437
+    },
+    {
+      "start_time": 21.3,
+      "end_time": 22.72,
+      "value": 0.3249047225216616
+    },
+    {
+      "start_time": 22.72,
+      "end_time": 24.14,
+      "value": 0.33232711254609654
+    },
+    {
+      "start_time": 24.14,
+      "end_time": 25.56,
+      "value": 0.33758026049306944
+    },
+    {
+      "start_time": 25.56,
+      "end_time": 26.98,
+      "value": 0.3252127994379021
+    },
+    {
+      "start_time": 26.98,
+      "end_time": 28.4,
+      "value": 0.3194015267399053
+    },
+    {
+      "start_time": 28.4,
+      "end_time": 29.82,
+      "value": 0.32959985027451416
+    },
+    {
+      "start_time": 29.82,
+      "end_time": 31.24,
+      "value": 0.35354860902723395
+    },
+    {
+      "start_time": 31.24,
+      "end_time": 32.66,
+      "value": 0.3497270542033444
+    },
+    {
+      "start_time": 32.66,
+      "end_time": 34.08,
+      "value": 0.34778292313917464
+    },
+    {
+      "start_time": 34.08,
+      "end_time": 35.5,
+      "value": 0.3599301350770637
+    },
+    {
+      "start_time": 35.5,
+      "end_time": 36.92,
+      "value": 0.3628300207963681
+    },
+    {
+      "start_time": 36.92,
+      "end_time": 38.34,
+      "value": 0.36848979054115516
+    },
+    {
+      "start_time": 38.34,
+      "end_time": 39.76,
+      "value": 0.38444140997075543
+    },
+    {
+      "start_time": 39.76,
+      "end_time": 41.18,
+      "value": 0.4015545520416304
+    },
+    {
+      "start_time": 41.18,
+      "end_time": 42.6,
+      "value": 0.40994984405337836
+    },
+    {
+      "start_time": 42.6,
+      "end_time": 44.02,
+      "value": 0.4015277854743276
+    },
+    {
+      "start_time": 44.02,
+      "end_time": 45.44,
+      "value": 0.394776232542918
+    },
+    {
+      "start_time": 45.44,
+      "end_time": 46.86,
+      "value": 0.37390834750950686
+    },
+    {
+      "start_time": 46.86,
+      "end_time": 48.28,
+      "value": 0.35590563530342934
+    },
+    {
+      "start_time": 48.28,
+      "end_time": 49.7,
+      "value": 0.3355290631596887
+    },
+    {
+      "start_time": 49.7,
+      "end_time": 51.12,
+      "value": 0.34109567270343377
+    },
+    {
+      "start_time": 51.12,
+      "end_time": 52.54,
+      "value": 0.344389006050708
+    },
+    {
+      "start_time": 52.54,
+      "end_time": 53.96,
+      "value": 0.3573427699423996
+    },
+    {
+      "start_time": 53.96,
+      "end_time": 55.38,
+      "value": 0.3395616138148945
+    },
+    {
+      "start_time": 55.38,
+      "end_time": 56.8,
+      "value": 0.3146803120396229
+    },
+    {
+      "start_time": 56.8,
+      "end_time": 58.22,
+      "value": 0.2981627260912343
+    },
+    {
+      "start_time": 58.22,
+      "end_time": 59.64,
+      "value": 0.29355532158044034
+    },
+    {
+      "start_time": 59.64,
+      "end_time": 61.06,
+      "value": 0.2922587114198096
+    },
+    {
+      "start_time": 61.06,
+      "end_time": 62.48,
+      "value": 0.29211201808416204
+    },
+    {
+      "start_time": 62.48,
+      "end_time": 63.9,
+      "value": 0.28934884051621834
+    },
+    {
+      "start_time": 63.9,
+      "end_time": 65.32,
+      "value": 0.2958874110351447
+    },
+    {
+      "start_time": 65.32,
+      "end_time": 66.74,
+      "value": 0.3014433034962783
+    },
+    {
+      "start_time": 66.74,
+      "end_time": 68.16,
+      "value": 0.31632676959945294
+    },
+    {
+      "start_time": 68.16,
+      "end_time": 69.58,
+      "value": 0.33967453527070307
+    },
+    {
+      "start_time": 69.58,
+      "end_time": 71.0,
+      "value": 0.3648137789269743
+    },
+    {
+      "start_time": 71.0,
+      "end_time": 72.42,
+      "value": 0.3878824822227125
+    },
+    {
+      "start_time": 72.42,
+      "end_time": 73.84,
+      "value": 0.4051358351012163
+    },
+    {
+      "start_time": 73.84,
+      "end_time": 75.26,
+      "value": 0.43935908709276394
+    },
+    {
+      "start_time": 75.26,
+      "end_time": 76.68,
+      "value": 0.46020616530237335
+    },
+    {
+      "start_time": 76.68,
+      "end_time": 78.1,
+      "value": 0.46453032516151427
+    },
+    {
+      "start_time": 78.1,
+      "end_time": 79.52,
+      "value": 0.4698500758560335
+    },
+    {
+      "start_time": 79.52,
+      "end_time": 80.94,
+      "value": 0.48797898824466734
+    },
+    {
+      "start_time": 80.94,
+      "end_time": 82.36,
+      "value": 0.5120952471568364
+    },
+    {
+      "start_time": 82.36,
+      "end_time": 83.78,
+      "value": 0.5292566945171405
+    },
+    {
+      "start_time": 83.78,
+      "end_time": 85.2,
+      "value": 0.5063937592075424
+    },
+    {
+      "start_time": 85.2,
+      "end_time": 86.62,
+      "value": 0.4714676757104903
+    },
+    {
+      "start_time": 86.62,
+      "end_time": 88.04,
+      "value": 0.44476823393979825
+    },
+    {
+      "start_time": 88.04,
+      "end_time": 89.46,
+      "value": 0.4353879113399281
+    },
+    {
+      "start_time": 89.46,
+      "end_time": 90.88,
+      "value": 0.45888571616773854
+    },
+    {
+      "start_time": 90.88,
+      "end_time": 92.3,
+      "value": 0.4747389475511205
+    },
+    {
+      "start_time": 92.3,
+      "end_time": 93.72,
+      "value": 0.5015066649798153
+    },
+    {
+      "start_time": 93.72,
+      "end_time": 95.14,
+      "value": 0.5158728880812449
+    },
+    {
+      "start_time": 95.14,
+      "end_time": 96.56,
+      "value": 0.5528620883986797
+    },
+    {
+      "start_time": 96.56,
+      "end_time": 97.98,
+      "value": 0.606693628406856
+    },
+    {
+      "start_time": 97.98,
+      "end_time": 99.4,
+      "value": 0.7100562829811683
+    },
+    {
+      "start_time": 99.4,
+      "end_time": 100.82,
+      "value": 0.8148717557299797
+    },
+    {
+      "start_time": 100.82,
+      "end_time": 102.24,
+      "value": 0.8049532787476592
+    },
+    {
+      "start_time": 102.24,
+      "end_time": 103.66,
+      "value": 0.7009066129104773
+    },
+    {
+      "start_time": 103.66,
+      "end_time": 105.08,
+      "value": 0.6383780296669758
+    },
+    {
+      "start_time": 105.08,
+      "end_time": 106.5,
+      "value": 0.6296800454195189
+    },
+    {
+      "start_time": 106.5,
+      "end_time": 107.92,
+      "value": 0.6464009945452663
+    },
+    {
+      "start_time": 107.92,
+      "end_time": 109.34,
+      "value": 0.6534324463074161
+    },
+    {
+      "start_time": 109.34,
+      "end_time": 110.76,
+      "value": 0.6440770082505852
+    },
+    {
+      "start_time": 110.76,
+      "end_time": 112.18,
+      "value": 0.6520052445742809
+    },
+    {
+      "start_time": 112.18,
+      "end_time": 113.6,
+      "value": 0.6799660608291154
+    },
+    {
+      "start_time": 113.6,
+      "end_time": 115.02,
+      "value": 0.7012010451508076
+    },
+    {
+      "start_time": 115.02,
+      "end_time": 116.44,
+      "value": 0.771367510196912
+    },
+    {
+      "start_time": 116.44,
+      "end_time": 117.86,
+      "value": 0.8670698032343632
+    },
+    {
+      "start_time": 117.86,
+      "end_time": 119.28,
+      "value": 0.9958968734349138
+    },
+    {
+      "start_time": 119.28,
+      "end_time": 120.7,
+      "value": 1.0
+    },
+    {
+      "start_time": 120.7,
+      "end_time": 122.12,
+      "value": 0.8578462114328792
+    },
+    {
+      "start_time": 122.12,
+      "end_time": 123.54,
+      "value": 0.7282458383738474
+    },
+    {
+      "start_time": 123.54,
+      "end_time": 124.96,
+      "value": 0.6523779899353525
+    },
+    {
+      "start_time": 124.96,
+      "end_time": 126.38,
+      "value": 0.5652855396756854
+    },
+    {
+      "start_time": 126.38,
+      "end_time": 127.8,
+      "value": 0.5005989019433992
+    },
+    {
+      "start_time": 127.8,
+      "end_time": 129.22,
+      "value": 0.4383269013411514
+    },
+    {
+      "start_time": 129.22,
+      "end_time": 130.64,
+      "value": 0.3617666770875047
+    },
+    {
+      "start_time": 130.64,
+      "end_time": 132.06,
+      "value": 0.3146716338166302
+    },
+    {
+      "start_time": 132.06,
+      "end_time": 133.48,
+      "value": 0.2875592968339124
+    },
+    {
+      "start_time": 133.48,
+      "end_time": 134.9,
+      "value": 0.26710749599808453
+    },
+    {
+      "start_time": 134.9,
+      "end_time": 136.32,
+      "value": 0.21501484185245556
+    },
+    {
+      "start_time": 136.32,
+      "end_time": 137.74,
+      "value": 0.1430163307427618
+    },
+    {
+      "start_time": 137.74,
+      "end_time": 139.16,
+      "value": 0.047712347229294336
+    },
+    {
+      "start_time": 139.16,
+      "end_time": 140.58,
+      "value": 0.0
+    },
+    {
+      "start_time": 140.58,
+      "end_time": 142.0,
+      "value": 0.000336673229354978
+    }
+  ],
+  "like_count": 77720,
+  "channel": "Ember Vale Games",
+  "channel_follower_count": 625000,
+  "creators": null,
+  "channel_is_verified": true,
+  "uploader": "Ember Vale Games",
+  "uploader_id": "@ember-vale-games",
+  "uploader_url": "https://www.youtube.com/@ember-vale-games",
+  "upload_date": "20140605",
+  "timestamp": 1401991663,
+  "availability": "needs_auth",
+  "original_url": "AgeRestrict",
+  "webpage_url_basename": "watch",
+  "webpage_url_domain": "youtube.com",
+  "extractor": "youtube",
+  "extractor_key": "Youtube",
+  "playlist": null,
+  "playlist_index": null,
+  "display_id": "AgeRestrict",
+  "fulltitle": "Crest of the Ember Vale - Trail of Ash Trailer",
+  "duration_string": "2:22",
+  "release_year": null,
+  "is_live": false,
+  "was_live": false,
+  "_has_drm": null,
+  "epoch": 1794539060,
+  "format": "399 - 1920x1080 (1080p)+251 - audio only (medium)",
+  "format_id": "399+251",
+  "ext": "webm",
+  "protocol": "https+https",
+  "language": "en",
+  "format_note": "1080p+medium",
+  "filesize_approx": 35222434,
+  "tbr": 1985.1680000000001,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "dynamic_range": "SDR",
+  "vcodec": "av01.0.08M.08",
+  "vbr": 1858.266,
+  "stretched_ratio": null,
+  "aspect_ratio": 1.78,
+  "acodec": "opus",
+  "abr": 126.902,
+  "asr": 48000,
+  "audio_channels": 2,
+  "_type": "video",
+  "_version": {
+    "version": "2026.10.26",
+    "current_git_head": null,
+    "release_git_head": "c91f8de0bfb3577894abad716eaaa01659e6bd14",
+    "repository": "yt-dlp/yt-dlp"
+  },
+  "_fixture": {
+    "trimmed": "formats (storyboards and itags 136,137,140,18,232,251), caption tracks (json3 only; automatic: en only), thumbnails",
+    "automatic_caption_languages": 160,
+    "stream_formats": 33,
+    "role": "age-restricted, metadata and some formats without sign-in",
+    "recorded": "2026-11-12",
+    "yt_dlp": "2026.10.26"
+  }
+}

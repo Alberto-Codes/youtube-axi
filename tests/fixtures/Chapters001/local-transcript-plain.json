@@ -1,0 +1,486 @@
+{
+ "text": " greetings this is nia brooks speaking from the kitchen bench today please check the proofing shelf notes beside the warm oven door mark the dough length on the slate before the next fold begins across several decades baking taught me patience with slow dough sticky preferment moments arrive when the jar looks sleepy and flat brunch service feels high stakes when guests arrive before noon Moments where the starter stalls still beat a collapsed crumb disaster On a rainy festival morning we still joke about an old family bake date the jar of starter smells mild so we feed it with flour and cool water then we wait beside the window until bubbles rise through the thick paste we mix a soft dough fold it on the board and rest it under a cloth later we shape a tight ball score a leaf pattern and slide it into a hot pot steam can abort the crust plan if the lid stays closed too long keep a short memory of fold times on the kitchen card near the scale the crust turns deep brown and the crumb stays open with a gentle sour note fans abort the rise when a draft hits the bowl from the door write memory cues beside the scale for the next bake day never abort the rest period even when the clock feels slow shared memory with a friend helps judge the windowpane stretch heat can abort oven spring when the door opens early good memory of steam time keeps the crust glossy and thin the abort rule saves flour when the dough feels torn at the edge last abort tip keep the peel dry before the slide into heat after the bake we cool the loaf on a rack above the counter a soft brush clears flour dust from the board before the next mix we store the leftover starter in a jar with a loose lid tomorrow we repeat the feed and watch the paste climb the marks friends taste the crumb and ask about the gentle sour note that is the whole quiet kitchen loop for this recording session coil the spare towel and wipe the bench before lights out",
+ "segments": [
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.6,
+   "text": " greetings this is nia brooks speaking from the kitchen bench today",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 4.6,
+   "end": 9.0,
+   "text": " please check the proofing shelf notes beside the warm oven door",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 9.0,
+   "end": 14.0,
+   "text": " mark the dough length on the slate before the next fold begins",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 14.0,
+   "end": 18.0,
+   "text": " across several decades baking taught me patience with slow dough",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 18.0,
+   "end": 22.0,
+   "text": " sticky preferment moments arrive when the jar looks sleepy and flat",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 22.0,
+   "end": 26.0,
+   "text": " brunch service feels high stakes when guests arrive before noon",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 26.0,
+   "end": 32.0,
+   "text": " Moments where the starter stalls still beat a collapsed crumb disaster",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 8,
+   "seek": 0,
+   "start": 32.0,
+   "end": 36.0,
+   "text": " On a rainy festival morning we still joke about an old family bake date",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 9,
+   "seek": 0,
+   "start": 36.0,
+   "end": 42.0,
+   "text": " the jar of starter smells mild so we feed it with flour and cool water",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 10,
+   "seek": 0,
+   "start": 42.0,
+   "end": 46.0,
+   "text": " then we wait beside the window until bubbles rise through the thick paste",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 11,
+   "seek": 0,
+   "start": 46.0,
+   "end": 50.0,
+   "text": " we mix a soft dough fold it on the board and rest it under a cloth",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 12,
+   "seek": 0,
+   "start": 50.0,
+   "end": 54.0,
+   "text": " later we shape a tight ball score a leaf pattern and slide it into a hot pot",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 13,
+   "seek": 0,
+   "start": 54.0,
+   "end": 58.0,
+   "text": " steam can abort the crust plan if the lid stays closed too long",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 14,
+   "seek": 0,
+   "start": 58.0,
+   "end": 62.0,
+   "text": " keep a short memory of fold times on the kitchen card near the scale",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 15,
+   "seek": 0,
+   "start": 62.0,
+   "end": 66.0,
+   "text": " the crust turns deep brown and the crumb stays open with a gentle sour note",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 16,
+   "seek": 0,
+   "start": 66.0,
+   "end": 70.0,
+   "text": " fans abort the rise when a draft hits the bowl from the door",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 17,
+   "seek": 0,
+   "start": 70.0,
+   "end": 74.0,
+   "text": " write memory cues beside the scale for the next bake day",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 18,
+   "seek": 0,
+   "start": 74.0,
+   "end": 78.0,
+   "text": " never abort the rest period even when the clock feels slow",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 19,
+   "seek": 0,
+   "start": 78.0,
+   "end": 82.0,
+   "text": " shared memory with a friend helps judge the windowpane stretch",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 20,
+   "seek": 0,
+   "start": 82.0,
+   "end": 86.0,
+   "text": " heat can abort oven spring when the door opens early",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 21,
+   "seek": 0,
+   "start": 86.0,
+   "end": 90.0,
+   "text": " good memory of steam time keeps the crust glossy and thin",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 22,
+   "seek": 0,
+   "start": 90.0,
+   "end": 94.0,
+   "text": " the abort rule saves flour when the dough feels torn at the edge",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 23,
+   "seek": 0,
+   "start": 94.0,
+   "end": 98.0,
+   "text": " last abort tip keep the peel dry before the slide into heat",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 24,
+   "seek": 0,
+   "start": 98.0,
+   "end": 102.0,
+   "text": " after the bake we cool the loaf on a rack above the counter",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 25,
+   "seek": 0,
+   "start": 102.0,
+   "end": 106.0,
+   "text": " a soft brush clears flour dust from the board before the next mix",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 26,
+   "seek": 0,
+   "start": 106.0,
+   "end": 110.0,
+   "text": " we store the leftover starter in a jar with a loose lid",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 27,
+   "seek": 0,
+   "start": 110.0,
+   "end": 114.0,
+   "text": " tomorrow we repeat the feed and watch the paste climb the marks",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 28,
+   "seek": 0,
+   "start": 114.0,
+   "end": 118.0,
+   "text": " friends taste the crumb and ask about the gentle sour note",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 29,
+   "seek": 0,
+   "start": 118.0,
+   "end": 122.0,
+   "text": " that is the whole quiet kitchen loop for this recording session",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  },
+  {
+   "id": 30,
+   "seek": 0,
+   "start": 122.0,
+   "end": 126.0,
+   "text": " coil the spare towel and wipe the bench before lights out",
+   "tokens": [
+    50365,
+    50400
+   ],
+   "avg_logprob": -0.3,
+   "compression_ratio": 1.4,
+   "no_speech_prob": 0.01,
+   "words": null,
+   "temperature": 0.0
+  }
+ ],
+ "language": "en"
+}

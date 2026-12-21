@@ -1,0 +1,1757 @@
+{
+  "id": "Chapters003",
+  "title": "Mending a Bent Brass Lamp Arm",
+  "channel": "Quiet Desk Workshop",
+  "uploader": "Quiet Desk Workshop",
+  "channel_id": "UC0000QuietDeskWork00004",
+  "duration": 1394,
+  "upload_date": "20261109",
+  "view_count": 63198,
+  "comment_count": 127,
+  "live_status": "not_live",
+  "language": "en-US",
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "Opening notes",
+      "end_time": 14
+    },
+    {
+      "start_time": 14,
+      "title": "The bent brass elbow",
+      "end_time": 62
+    },
+    {
+      "start_time": 62,
+      "title": "Opening the collar",
+      "end_time": 114
+    },
+    {
+      "start_time": 114,
+      "title": "Cleaning the grit",
+      "end_time": 180
+    },
+    {
+      "start_time": 180,
+      "title": "Paper shim fit",
+      "end_time": 223
+    },
+    {
+      "start_time": 223,
+      "title": "Why the spring squeaks",
+      "end_time": 278
+    },
+    {
+      "start_time": 278,
+      "title": "Why a loose arm drifts",
+      "end_time": 331
+    },
+    {
+      "start_time": 331,
+      "title": "Why a warm cord matters",
+      "end_time": 424
+    },
+    {
+      "start_time": 424,
+      "title": "Mixed torque checks",
+      "end_time": 482
+    },
+    {
+      "start_time": 482,
+      "title": "Stage 1: Disassembly",
+      "end_time": 563
+    },
+    {
+      "start_time": 563,
+      "title": "Stage 2: Cleaning",
+      "end_time": 580
+    },
+    {
+      "start_time": 580,
+      "title": "Stage 3: Reseating",
+      "end_time": 708
+    },
+    {
+      "start_time": 708,
+      "title": "Workshop twist: dry cloth",
+      "end_time": 869
+    },
+    {
+      "start_time": 869,
+      "title": "Demo on the bench light",
+      "end_time": 960
+    },
+    {
+      "start_time": 960,
+      "title": "Soft clamp test",
+      "end_time": 1075
+    },
+    {
+      "start_time": 1075,
+      "title": "Switch click tests",
+      "end_time": 1182
+    },
+    {
+      "start_time": 1182,
+      "title": "Meter draw tests",
+      "end_time": 1247
+    },
+    {
+      "start_time": 1247,
+      "title": "Which tools the lamp needs",
+      "end_time": 1324
+    },
+    {
+      "start_time": 1324,
+      "title": "Closing notes",
+      "end_time": 1394
+    }
+  ],
+  "description": "In this video, I look at a bent brass lamp arm and a set of hand tools that a quiet desk used to make this joint hold an angle much better than expected. \n\nRepair Notes: https://example.com/quiet-desk/lamp-arm\nKit: https://example.com/quiet-desk/brass-kit                                             ",
+  "formats": [
+    {
+      "format_id": "sb3",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 48,
+      "height": 27,
+      "fps": 0.07173601147776183,
+      "columns": 10,
+      "rows": 10,
+      "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L0/default.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L0/default.jpg",
+          "duration": 1394.0
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "sb2",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 80,
+      "height": 45,
+      "fps": 0.10114777618364419,
+      "columns": 10,
+      "rows": 10,
+      "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L1/M$M.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L1/M0.jpg",
+          "duration": 988.6524822695036
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L1/M1.jpg",
+          "duration": 405.3475177304964
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "sb1",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 160,
+      "height": 90,
+      "fps": 0.10114777618364419,
+      "columns": 5,
+      "rows": 5,
+      "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M$M.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M0.jpg",
+          "duration": 247.1631205673759
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M1.jpg",
+          "duration": 247.1631205673759
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M2.jpg",
+          "duration": 247.1631205673759
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M3.jpg",
+          "duration": 247.1631205673759
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M4.jpg",
+          "duration": 247.1631205673759
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L2/M5.jpg",
+          "duration": 158.1843971631206
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "sb0",
+      "ext": "mhtml",
+      "protocol": "mhtml",
+      "vcodec": "none",
+      "acodec": "none",
+      "width": 320,
+      "height": 180,
+      "fps": 0.10114777618364419,
+      "columns": 3,
+      "rows": 3,
+      "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M$M.jpg",
+      "fragments": [
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M0.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M1.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M2.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M3.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M4.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M5.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M6.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M7.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M8.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M9.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M10.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M11.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M12.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M13.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M14.jpg",
+          "duration": 88.97872340425532
+        },
+        {
+          "url": "https://i.ytimg.com/sb/Chapters003/storyboard3_L3/M15.jpg",
+          "duration": 59.31914893617022
+        }
+      ],
+      "format_note": "storyboard"
+    },
+    {
+      "format_id": "134",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "avc1.4D401E",
+      "acodec": "none",
+      "width": 640,
+      "height": 360,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=134",
+      "format_note": "360p"
+    },
+    {
+      "format_id": "18",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "avc1.42001E",
+      "acodec": "mp4a.40.2",
+      "width": 640,
+      "height": 360,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=18",
+      "format_note": "360p"
+    },
+    {
+      "format_id": "243",
+      "ext": "webm",
+      "protocol": "https",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "width": 640,
+      "height": 360,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=243",
+      "format_note": "360p"
+    },
+    {
+      "format_id": "244",
+      "ext": "webm",
+      "protocol": "https",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "width": 854,
+      "height": 480,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=244",
+      "format_note": "480p"
+    },
+    {
+      "format_id": "397",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "width": 854,
+      "height": 480,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=397",
+      "format_note": "480p"
+    },
+    {
+      "format_id": "136",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "avc1.4D401F",
+      "acodec": "none",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=136",
+      "format_note": "720p"
+    },
+    {
+      "format_id": "247",
+      "ext": "webm",
+      "protocol": "https",
+      "vcodec": "vp9",
+      "acodec": "none",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "url": "https://stream.invalid/videoplayback?itag=247",
+      "format_note": "720p"
+    },
+    {
+      "format_id": "398",
+      "ext": "mp4",
+      "protocol": "https",
+      "vcodec": "av01.0.08M.08",
+      "acodec": "none",
+      "width": 1280,
+      "height": 720,
+      "fps": 60,
+      "url": "https://stream.invalid/videoplayback?itag=398",
+      "format_note": "720p60"
+    }
+  ],
+  "subtitles": {
+    "en-US": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=en-US&expire=1794576681",
+        "name": "English (United States)"
+      }
+    ]
+  },
+  "automatic_captions": {
+    "ab": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ab&expire=1794576681",
+        "name": "Abkhazian"
+      }
+    ],
+    "aa": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=aa&expire=1794576681",
+        "name": "Afar"
+      }
+    ],
+    "af": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=af&expire=1794576681",
+        "name": "Afrikaans"
+      }
+    ],
+    "ak": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ak&expire=1794576681",
+        "name": "Akan"
+      }
+    ],
+    "sq": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sq&expire=1794576681",
+        "name": "Albanian"
+      }
+    ],
+    "am": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=am&expire=1794576681",
+        "name": "Amharic"
+      }
+    ],
+    "ar-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&expire=1794576681",
+        "name": "Arabic (Original)"
+      }
+    ],
+    "ar": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&expire=1794576681",
+        "name": "Arabic"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=bn&tlang=ar&expire=1794576681",
+        "name": "Arabic"
+      }
+    ],
+    "hy": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=hy&expire=1794576681",
+        "name": "Armenian"
+      }
+    ],
+    "as": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=as&expire=1794576681",
+        "name": "Assamese"
+      }
+    ],
+    "ay": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ay&expire=1794576681",
+        "name": "Aymara"
+      }
+    ],
+    "az": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=az&expire=1794576681",
+        "name": "Azerbaijani"
+      }
+    ],
+    "bn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=bn&expire=1794576681",
+        "name": "Bangla"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=bn&expire=1794576681",
+        "name": "Bangla"
+      }
+    ],
+    "ba": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ba&expire=1794576681",
+        "name": "Bashkir"
+      }
+    ],
+    "eu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=eu&expire=1794576681",
+        "name": "Basque"
+      }
+    ],
+    "be": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=be&expire=1794576681",
+        "name": "Belarusian"
+      }
+    ],
+    "bho": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=bho&expire=1794576681",
+        "name": "Bhojpuri"
+      }
+    ],
+    "bs": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=bs&expire=1794576681",
+        "name": "Bosnian"
+      }
+    ],
+    "br": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=br&expire=1794576681",
+        "name": "Breton"
+      }
+    ],
+    "bg": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=bg&expire=1794576681",
+        "name": "Bulgarian"
+      }
+    ],
+    "my": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=my&expire=1794576681",
+        "name": "Burmese"
+      }
+    ],
+    "ca": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ca&expire=1794576681",
+        "name": "Catalan"
+      }
+    ],
+    "ceb": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ceb&expire=1794576681",
+        "name": "Cebuano"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=zh-Hans&expire=1794576681",
+        "name": "Chinese (Simplified)"
+      }
+    ],
+    "zh-Hant": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=zh-Hant&expire=1794576681",
+        "name": "Chinese (Traditional)"
+      }
+    ],
+    "co": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=co&expire=1794576681",
+        "name": "Corsican"
+      }
+    ],
+    "hr": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=hr&expire=1794576681",
+        "name": "Croatian"
+      }
+    ],
+    "cs": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=cs&expire=1794576681",
+        "name": "Czech"
+      }
+    ],
+    "da": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=da&expire=1794576681",
+        "name": "Danish"
+      }
+    ],
+    "dv": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=dv&expire=1794576681",
+        "name": "Divehi"
+      }
+    ],
+    "nl": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=nl&expire=1794576681",
+        "name": "Dutch"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=nl&expire=1794576681",
+        "name": "Dutch"
+      }
+    ],
+    "dz": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=dz&expire=1794576681",
+        "name": "Dzongkha"
+      }
+    ],
+    "en": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=en&expire=1794576681",
+        "name": "English"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=en&expire=1794576681",
+        "name": "English"
+      }
+    ],
+    "eo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=eo&expire=1794576681",
+        "name": "Esperanto"
+      }
+    ],
+    "et": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=et&expire=1794576681",
+        "name": "Estonian"
+      }
+    ],
+    "ee": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ee&expire=1794576681",
+        "name": "Ewe"
+      }
+    ],
+    "fo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fo&expire=1794576681",
+        "name": "Faroese"
+      }
+    ],
+    "fj": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fj&expire=1794576681",
+        "name": "Fijian"
+      }
+    ],
+    "fil": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fil&expire=1794576681",
+        "name": "Filipino"
+      }
+    ],
+    "fi": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fi&expire=1794576681",
+        "name": "Finnish"
+      }
+    ],
+    "fr": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=fr&expire=1794576681",
+        "name": "French"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fr&expire=1794576681",
+        "name": "French"
+      }
+    ],
+    "gaa": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=gaa&expire=1794576681",
+        "name": "Ga"
+      }
+    ],
+    "gl": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=gl&expire=1794576681",
+        "name": "Galician"
+      }
+    ],
+    "lg": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=lg&expire=1794576681",
+        "name": "Ganda"
+      }
+    ],
+    "ka": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ka&expire=1794576681",
+        "name": "Georgian"
+      }
+    ],
+    "de": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=de&expire=1794576681",
+        "name": "German"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=de&expire=1794576681",
+        "name": "German"
+      }
+    ],
+    "el": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=el&expire=1794576681",
+        "name": "Greek"
+      }
+    ],
+    "gn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=gn&expire=1794576681",
+        "name": "Guarani"
+      }
+    ],
+    "gu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=gu&expire=1794576681",
+        "name": "Gujarati"
+      }
+    ],
+    "ht": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ht&expire=1794576681",
+        "name": "Haitian Creole"
+      }
+    ],
+    "ha": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ha&expire=1794576681",
+        "name": "Hausa"
+      }
+    ],
+    "haw": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=haw&expire=1794576681",
+        "name": "Hawaiian"
+      }
+    ],
+    "iw": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=iw&expire=1794576681",
+        "name": "Hebrew"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=iw&expire=1794576681",
+        "name": "Hebrew"
+      }
+    ],
+    "hi": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=hi&expire=1794576681",
+        "name": "Hindi"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=hi&expire=1794576681",
+        "name": "Hindi"
+      }
+    ],
+    "hmn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=hmn&expire=1794576681",
+        "name": "Hmong"
+      }
+    ],
+    "hu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=hu&expire=1794576681",
+        "name": "Hungarian"
+      }
+    ],
+    "is": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=is&expire=1794576681",
+        "name": "Icelandic"
+      }
+    ],
+    "ig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ig&expire=1794576681",
+        "name": "Igbo"
+      }
+    ],
+    "id": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=id&expire=1794576681",
+        "name": "Indonesian"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=id&expire=1794576681",
+        "name": "Indonesian"
+      }
+    ],
+    "iu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=iu&expire=1794576681",
+        "name": "Inuktitut"
+      }
+    ],
+    "ga": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ga&expire=1794576681",
+        "name": "Irish"
+      }
+    ],
+    "it": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=it&expire=1794576681",
+        "name": "Italian"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=it&expire=1794576681",
+        "name": "Italian"
+      }
+    ],
+    "ja": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ja&expire=1794576681",
+        "name": "Japanese"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ja&expire=1794576681",
+        "name": "Japanese"
+      }
+    ],
+    "jv": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=jv&expire=1794576681",
+        "name": "Javanese"
+      }
+    ],
+    "kl": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=kl&expire=1794576681",
+        "name": "Kalaallisut"
+      }
+    ],
+    "kn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=kn&expire=1794576681",
+        "name": "Kannada"
+      }
+    ],
+    "kk": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=kk&expire=1794576681",
+        "name": "Kazakh"
+      }
+    ],
+    "kha": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=kha&expire=1794576681",
+        "name": "Khasi"
+      }
+    ],
+    "km": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=km&expire=1794576681",
+        "name": "Khmer"
+      }
+    ],
+    "rw": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=rw&expire=1794576681",
+        "name": "Kinyarwanda"
+      }
+    ],
+    "ko": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ko&expire=1794576681",
+        "name": "Korean"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ko&expire=1794576681",
+        "name": "Korean"
+      }
+    ],
+    "kri": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=kri&expire=1794576681",
+        "name": "Krio"
+      }
+    ],
+    "ku": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ku&expire=1794576681",
+        "name": "Kurdish"
+      }
+    ],
+    "ky": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ky&expire=1794576681",
+        "name": "Kyrgyz"
+      }
+    ],
+    "lo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=lo&expire=1794576681",
+        "name": "Lao"
+      }
+    ],
+    "la": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=la&expire=1794576681",
+        "name": "Latin"
+      }
+    ],
+    "lv": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=lv&expire=1794576681",
+        "name": "Latvian"
+      }
+    ],
+    "ln": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ln&expire=1794576681",
+        "name": "Lingala"
+      }
+    ],
+    "lt": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=lt&expire=1794576681",
+        "name": "Lithuanian"
+      }
+    ],
+    "lua": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=lua&expire=1794576681",
+        "name": "Luba-Lulua"
+      }
+    ],
+    "luo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=luo&expire=1794576681",
+        "name": "Luo"
+      }
+    ],
+    "lb": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=lb&expire=1794576681",
+        "name": "Luxembourgish"
+      }
+    ],
+    "mk": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mk&expire=1794576681",
+        "name": "Macedonian"
+      }
+    ],
+    "mg": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mg&expire=1794576681",
+        "name": "Malagasy"
+      }
+    ],
+    "ms": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ms&expire=1794576681",
+        "name": "Malay"
+      }
+    ],
+    "ml": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ml&expire=1794576681",
+        "name": "Malayalam"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ml&expire=1794576681",
+        "name": "Malayalam"
+      }
+    ],
+    "mt": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mt&expire=1794576681",
+        "name": "Maltese"
+      }
+    ],
+    "gv": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=gv&expire=1794576681",
+        "name": "Manx"
+      }
+    ],
+    "mi": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mi&expire=1794576681",
+        "name": "Māori"
+      }
+    ],
+    "mr": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mr&expire=1794576681",
+        "name": "Marathi"
+      }
+    ],
+    "mn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mn&expire=1794576681",
+        "name": "Mongolian"
+      }
+    ],
+    "mfe": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=mfe&expire=1794576681",
+        "name": "Morisyen"
+      }
+    ],
+    "ne": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ne&expire=1794576681",
+        "name": "Nepali"
+      }
+    ],
+    "new": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=new&expire=1794576681",
+        "name": "Newari"
+      }
+    ],
+    "nso": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=nso&expire=1794576681",
+        "name": "Northern Sotho"
+      }
+    ],
+    "no": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=no&expire=1794576681",
+        "name": "Norwegian"
+      }
+    ],
+    "ny": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ny&expire=1794576681",
+        "name": "Nyanja"
+      }
+    ],
+    "oc": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=oc&expire=1794576681",
+        "name": "Occitan"
+      }
+    ],
+    "or": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=or&expire=1794576681",
+        "name": "Odia"
+      }
+    ],
+    "om": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=om&expire=1794576681",
+        "name": "Oromo"
+      }
+    ],
+    "os": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=os&expire=1794576681",
+        "name": "Ossetic"
+      }
+    ],
+    "pam": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=pam&expire=1794576681",
+        "name": "Pampanga"
+      }
+    ],
+    "ps": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ps&expire=1794576681",
+        "name": "Pashto"
+      }
+    ],
+    "fa": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fa&expire=1794576681",
+        "name": "Persian"
+      }
+    ],
+    "pl": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=pl&expire=1794576681",
+        "name": "Polish"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=pl&expire=1794576681",
+        "name": "Polish"
+      }
+    ],
+    "pt": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=pt&expire=1794576681",
+        "name": "Portuguese"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=pt&expire=1794576681",
+        "name": "Portuguese"
+      }
+    ],
+    "pt-PT": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=pt-PT&expire=1794576681",
+        "name": "Portuguese (Portugal)"
+      }
+    ],
+    "pa": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=pa&expire=1794576681",
+        "name": "Punjabi"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=pa&expire=1794576681",
+        "name": "Punjabi"
+      }
+    ],
+    "qu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=qu&expire=1794576681",
+        "name": "Quechua"
+      }
+    ],
+    "ro": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ro&expire=1794576681",
+        "name": "Romanian"
+      }
+    ],
+    "rn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=rn&expire=1794576681",
+        "name": "Rundi"
+      }
+    ],
+    "ru": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ru&expire=1794576681",
+        "name": "Russian"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ru&expire=1794576681",
+        "name": "Russian"
+      }
+    ],
+    "sm": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sm&expire=1794576681",
+        "name": "Samoan"
+      }
+    ],
+    "sg": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sg&expire=1794576681",
+        "name": "Sango"
+      }
+    ],
+    "sa": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sa&expire=1794576681",
+        "name": "Sanskrit"
+      }
+    ],
+    "gd": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=gd&expire=1794576681",
+        "name": "Scottish Gaelic"
+      }
+    ],
+    "sr": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sr&expire=1794576681",
+        "name": "Serbian"
+      }
+    ],
+    "crs": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=crs&expire=1794576681",
+        "name": "Seselwa Creole French"
+      }
+    ],
+    "sn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sn&expire=1794576681",
+        "name": "Shona"
+      }
+    ],
+    "sd": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sd&expire=1794576681",
+        "name": "Sindhi"
+      }
+    ],
+    "si": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=si&expire=1794576681",
+        "name": "Sinhala"
+      }
+    ],
+    "sk": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sk&expire=1794576681",
+        "name": "Slovak"
+      }
+    ],
+    "sl": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sl&expire=1794576681",
+        "name": "Slovenian"
+      }
+    ],
+    "so": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=so&expire=1794576681",
+        "name": "Somali"
+      }
+    ],
+    "st": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=st&expire=1794576681",
+        "name": "Southern Sotho"
+      }
+    ],
+    "es": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=es&expire=1794576681",
+        "name": "Spanish"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=es&expire=1794576681",
+        "name": "Spanish"
+      }
+    ],
+    "su": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=su&expire=1794576681",
+        "name": "Sundanese"
+      }
+    ],
+    "sw": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sw&expire=1794576681",
+        "name": "Swahili"
+      }
+    ],
+    "ss": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ss&expire=1794576681",
+        "name": "Swati"
+      }
+    ],
+    "sv": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=sv&expire=1794576681",
+        "name": "Swedish"
+      }
+    ],
+    "tg": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=tg&expire=1794576681",
+        "name": "Tajik"
+      }
+    ],
+    "ta": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ta&expire=1794576681",
+        "name": "Tamil"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ta&expire=1794576681",
+        "name": "Tamil"
+      }
+    ],
+    "tt": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=tt&expire=1794576681",
+        "name": "Tatar"
+      }
+    ],
+    "te": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=te&expire=1794576681",
+        "name": "Telugu"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=te&expire=1794576681",
+        "name": "Telugu"
+      }
+    ],
+    "th": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=th&expire=1794576681",
+        "name": "Thai"
+      }
+    ],
+    "bo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=bo&expire=1794576681",
+        "name": "Tibetan"
+      }
+    ],
+    "ti": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ti&expire=1794576681",
+        "name": "Tigrinya"
+      }
+    ],
+    "to": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=to&expire=1794576681",
+        "name": "Tongan"
+      }
+    ],
+    "ts": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ts&expire=1794576681",
+        "name": "Tsonga"
+      }
+    ],
+    "tn": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=tn&expire=1794576681",
+        "name": "Tswana"
+      }
+    ],
+    "tum": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=tum&expire=1794576681",
+        "name": "Tumbuka"
+      }
+    ],
+    "tr": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=tr&expire=1794576681",
+        "name": "Turkish"
+      }
+    ],
+    "tk": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=tk&expire=1794576681",
+        "name": "Turkmen"
+      }
+    ],
+    "uk": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=uk&expire=1794576681",
+        "name": "Ukrainian"
+      },
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=uk&expire=1794576681",
+        "name": "Ukrainian"
+      }
+    ],
+    "ur": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ur&expire=1794576681",
+        "name": "Urdu"
+      }
+    ],
+    "ug": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ug&expire=1794576681",
+        "name": "Uyghur"
+      }
+    ],
+    "uz": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=uz&expire=1794576681",
+        "name": "Uzbek"
+      }
+    ],
+    "ve": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=ve&expire=1794576681",
+        "name": "Venda"
+      }
+    ],
+    "vi": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=vi&expire=1794576681",
+        "name": "Vietnamese"
+      }
+    ],
+    "war": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=war&expire=1794576681",
+        "name": "Waray"
+      }
+    ],
+    "cy": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=cy&expire=1794576681",
+        "name": "Welsh"
+      }
+    ],
+    "fy": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=fy&expire=1794576681",
+        "name": "Western Frisian"
+      }
+    ],
+    "wo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=wo&expire=1794576681",
+        "name": "Wolof"
+      }
+    ],
+    "xh": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=xh&expire=1794576681",
+        "name": "Xhosa"
+      }
+    ],
+    "yi": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=yi&expire=1794576681",
+        "name": "Yiddish"
+      }
+    ],
+    "yo": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=yo&expire=1794576681",
+        "name": "Yoruba"
+      }
+    ],
+    "zu": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ar&tlang=zu&expire=1794576681",
+        "name": "Zulu"
+      }
+    ],
+    "bn-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=bn&expire=1794576681",
+        "name": "Bangla (Original)"
+      }
+    ],
+    "nl-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=nl&expire=1794576681",
+        "name": "Dutch (Original)"
+      }
+    ],
+    "en-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=en&expire=1794576681",
+        "name": "English (Original)"
+      }
+    ],
+    "fr-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=fr&expire=1794576681",
+        "name": "French (Original)"
+      }
+    ],
+    "de-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=de&expire=1794576681",
+        "name": "German (Original)"
+      }
+    ],
+    "iw-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=iw&expire=1794576681",
+        "name": "Hebrew (Original)"
+      }
+    ],
+    "hi-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=hi&expire=1794576681",
+        "name": "Hindi (Original)"
+      }
+    ],
+    "id-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=id&expire=1794576681",
+        "name": "Indonesian (Original)"
+      }
+    ],
+    "it-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=it&expire=1794576681",
+        "name": "Italian (Original)"
+      }
+    ],
+    "ja-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ja&expire=1794576681",
+        "name": "Japanese (Original)"
+      }
+    ],
+    "ko-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ko&expire=1794576681",
+        "name": "Korean (Original)"
+      }
+    ],
+    "ml-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ml&expire=1794576681",
+        "name": "Malayalam (Original)"
+      }
+    ],
+    "pl-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=pl&expire=1794576681",
+        "name": "Polish (Original)"
+      }
+    ],
+    "pt-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=pt&expire=1794576681",
+        "name": "Portuguese (Original)"
+      }
+    ],
+    "pa-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=pa&expire=1794576681",
+        "name": "Punjabi (Original)"
+      }
+    ],
+    "ru-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ru&expire=1794576681",
+        "name": "Russian (Original)"
+      }
+    ],
+    "es-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=es&expire=1794576681",
+        "name": "Spanish (Original)"
+      }
+    ],
+    "ta-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=ta&expire=1794576681",
+        "name": "Tamil (Original)"
+      }
+    ],
+    "te-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=te&expire=1794576681",
+        "name": "Telugu (Original)"
+      }
+    ],
+    "uk-orig": [
+      {
+        "ext": "json3",
+        "url": "https://www.youtube.com/api/timedtext?v=Chapters003&lang=uk&expire=1794576681",
+        "name": "Ukrainian (Original)"
+      }
+    ]
+  },
+  "_fixture": {
+    "main": {
+      "role": "19 chapters with a first chapter of 271 chars, manual en-US, 178 automatic keys",
+      "recorded": "2026-11-12, copied from a cache on 2026-11-13",
+      "trimmed": "formats (none), description (first 300 chars), caption URLs (only the parameters v, lang, tlang, kind, name, fmt and expire), caption keys (json3 only: the original URL and one translation URL)",
+      "automatic_caption_languages": 178
+    },
+    "frames": {
+      "role": "19 chapters, no heatmap, 4 comments that cite 4 different moments, storyboard 320x180",
+      "recorded": "2026-11-12",
+      "source": "a local cache; storyboard formats and some video formats",
+      "trimmed": "stream URLs are placeholders below stream.invalid; no caption tracks"
+    }
+  },
+  "fulltitle": "Mending a Bent Brass Lamp Arm",
+  "channel_url": "https://www.youtube.com/channel/UC0000QuietDeskWork00004",
+  "uploader_id": "@quiet-desk-workshop",
+  "uploader_url": "https://www.youtube.com/@quiet-desk-workshop",
+  "duration_string": "23:14",
+  "timestamp": 1794232818,
+  "like_count": 1263,
+  "heatmap": null,
+  "availability": "public",
+  "age_limit": 0,
+  "_has_drm": null,
+  "webpage_url": "https://www.youtube.com/watch?v=Chapters003",
+  "epoch": 1794551483,
+  "is_live": false,
+  "was_live": false
+}

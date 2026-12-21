@@ -1,0 +1,23 @@
+{
+ "_fixture": "hand-built on 2026-11-13: the live request for this track got HTTP 429; the text is a placeholder in the language of the key, not the real track",
+ "events": [
+  {
+   "tStartMs": 1000,
+   "dDurationMs": 2500,
+   "segs": [
+    {
+     "utf8": "これはテスト用の作られた字幕です"
+    }
+   ]
+  },
+  {
+   "tStartMs": 4000,
+   "dDurationMs": 2500,
+   "segs": [
+    {
+     "utf8": "二行目の作られた字幕です"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "case": "blocked by a copyright claim",
+ "recorded": "2026-11-12",
+ "yt_dlp": "2026.10.26",
+ "command": [
+  "yt-dlp",
+  "--ignore-config",
+  "--no-progress",
+  "-J",
+  "--skip-download",
+  "--",
+  "CopyClaim01"
+ ],
+ "exit_code": 1,
+ "stderr": "ERROR: [youtube] CopyClaim01: Video unavailable. It was blocked due to the claimed content by AltraModaMusic.\n"
+}

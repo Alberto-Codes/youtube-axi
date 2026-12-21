@@ -103,7 +103,7 @@ The tool does not install other programs. Install them first.
 | Program | Minimum version | Purpose |
 |---|---|---|
 | `yt-dlp` | 2026.10.26 | Gets the metadata, captions, comments, storyboards and streams |
-| `yt-dlp-ejs` | 0.8.0 | Solves the JavaScript challenges of YouTube for `yt-dlp` |
+| `yt-dlp-ejs` | 0.8.0 | Required by `yt-dlp` for YouTube |
 | `deno` | 2.3.0 | Runs the JavaScript of `yt-dlp-ejs` |
 | `ffmpeg` | 9.0.2 | Cuts frames, makes contact sheets and grey copies of the storyboard for `--by scenes`. It must decode WebP, encode JPEG, and have the `drawtext` filter with a font. For `frames --full-size`, it must read HTTPS input and decode VP9. |
 

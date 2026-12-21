@@ -633,7 +633,7 @@ help[4]: Run `youtube-axi transcript Chapters001` to read the transcript,Run `yo
 A cut description adds `500 shown` and one more hint before the `channel` hint:
 
 ```
-  description_size: 2351 chars and 500 shown
+  description_size: 1604 chars and 500 shown
 ...
 help[5]: Run `youtube-axi transcript ManualCap01` to read the transcript,Run `youtube-axi find ManualCap01 <term>` to find the times of a word in the transcript and the description,Run `youtube-axi video ManualCap01 --full` to see the complete description,"Run `youtube-axi channel ManualCap01` to see the creator description, links and recent videos",Run `youtube-axi comments ManualCap01` to see the top comments and the timestamps that they cite
 ```

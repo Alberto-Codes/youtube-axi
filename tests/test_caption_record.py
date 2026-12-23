@@ -13,6 +13,7 @@ import threading
 
 import pytest
 from fake_downloader import FIXTURES, RATE_LIMITED, FakeDownloader
+from fake_transcriber import SETUP_HINT
 from test_find import with_chapter_lines
 from test_frames import FakeCutter
 from test_full import FakeCutter as FullCutter
@@ -89,6 +90,7 @@ def test_after_a_refusal_more_commands_send_no_caption_request(
             f"Run `youtube-axi transcript {LESSON}` after 2026-11-13 14:00 UTC to "
             "request the captions"
         ),
+        SETUP_HINT,
         (
             f"Run `youtube-axi transcript {LESSON} --retry` only after a change of "
             "the network; it sends one caption request now"
@@ -407,8 +409,9 @@ def test_find_in_the_wait_gives_the_time_of_the_record(capsys, fake, test_clock)
     refuse_once(capsys, fake, test_clock)
     _, out, _ = run(capsys, "find", LESSON, "abort")
     assert out["captions"] == f"en (automatic), not available now ({REFUSED})"
-    assert out["help"][:2] == [
+    assert out["help"][:3] == [
         f"Run `youtube-axi find {LESSON} abort` {AFTER} to also examine the transcript",
+        SETUP_HINT,
         CONTINUE,
     ]
     assert not any("again later" in hint for hint in out["help"])

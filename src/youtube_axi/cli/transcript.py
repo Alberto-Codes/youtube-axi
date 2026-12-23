@@ -19,14 +19,14 @@ approximate tokens, and the last chapter has no ``--full`` hint.
 ``--local`` reads or makes a local transcript (``application/local.py``),
 and its ``made`` field tells how this host made it. In the wait after a
 refusal and for a video without captions, the ``--local`` hint with its
-cost shows when the host can make a local transcript (``local_ready``).
+cost, or the hint to its setup, comes from ``local_hints``.
 """
 
 import re
 
 from youtube_axi.adapters.toon import field, table, values
 from youtube_axi.application.captions import CaptionGate
-from youtube_axi.application.local import LocalPorts, local_ready, make_local
+from youtube_axi.application.local import LocalPorts, local_hints, make_local
 from youtube_axi.application.transcript import load_transcript
 from youtube_axi.application.video import Video
 from youtube_axi.cli.arguments import Invocation, Usage, value_usage
@@ -44,7 +44,7 @@ from youtube_axi.domain.captions import (
 )
 from youtube_axi.domain.clock import clock, parse_time
 from youtube_axi.domain.frames import storyboard
-from youtube_axi.domain.local import NO_SPEECH, local_hint
+from youtube_axi.domain.local import NO_SPEECH
 from youtube_axi.domain.strip import strip_hint
 from youtube_axi.domain.transcript import Part, tokens, transcript_part
 from youtube_axi.domain.video import unavailable_state
@@ -104,21 +104,21 @@ def _transcript_range(
     return (int(chapter) if chapter else None), start, end
 
 
-def _no_track(video_id: str, info: dict, language: str | None, local: bool) -> int:
+def _no_track(video_id: str, info: dict, language: str | None, local: list[str]) -> int:
     """Report a video without captions, or without the requested language.
 
     Its hints print as one inline TOON array.
 
     For an absent language, ``languages`` lists the manual tracks and the
     original automatic track, and ``translations`` counts the others. A
-    video without captions also gets the ``--local`` hint when the host can
-    make a local transcript.
+    video without captions also gets the hint to a local transcript, or to
+    its setup.
 
     Args:
         video_id: The video ID.
         info: The metadata of the video.
         language: The requested language, or None.
-        local: Whether ``transcript --local`` can operate for the video.
+        local: The hint to a local transcript or to its setup, or no hint.
 
     Returns:
         0, because the empty state is definite.
@@ -127,7 +127,7 @@ def _no_track(video_id: str, info: dict, language: str | None, local: bool) -> i
     if language is None or not available:
         field("transcript", "0 caption tracks for this video")
         hints = [_video_hint(video_id)]
-        values("help", hints + ([local_hint(video_id, info)] if local else []))
+        values("help", hints + local)
         return 0
     field("transcript", f"0 caption tracks in {language} for this video")
     values("languages", available)
@@ -148,7 +148,7 @@ def _video_hint(video_id: str) -> str:
 
 
 def _unavailable(
-    video_id: str, found: Video, track: CaptionTrack, carried: str, local: bool
+    video_id: str, found: Video, track: CaptionTrack, carried: str, local: list[str]
 ) -> int:
     """Report a caption track that the command cannot get now.
 
@@ -165,7 +165,7 @@ def _unavailable(
         found: The video, with the cause and the time of the next request.
         track: The caption track.
         carried: The ``--lang`` and ``--timestamps`` flags to keep.
-        local: Whether ``transcript --local`` can operate for the video.
+        local: The hint to a local transcript or to its setup, or no hint.
 
     Returns:
         0, because the state is definite.
@@ -185,7 +185,7 @@ def _unavailable(
         hints.append(
             f"Run `{command}` after {utc(found.retry_at)} to request the captions"
         )
-        hints += [local_hint(video_id, found.info)] if local else []
+        hints += local
         hints += [
             (
                 f"Run `{command} --retry` only after a change of the network; "
@@ -358,7 +358,8 @@ def show(invocation: Invocation, ports: Ports, now: float, local: Transcriber) -
         invocation: The validated command line; the argument is a video ID.
         ports: The downloader, the cache and the caption gate.
         now: The current Unix time.
-        local: The transcriber of ``--local`` and of its hints.
+        local: The transcriber of ``--local``, of its hint and of the hint
+            to its setup.
 
     Returns:
         0. A video without captions, a track that the command cannot get
@@ -390,16 +391,17 @@ def show(invocation: Invocation, ports: Ports, now: float, local: Transcriber) -
         raise value_usage(exc, name) from None
     wait_field(found)
     if track is None:
-        ready = language is None and local_ready(local, found.info)
-        return _no_track(video_id, found.info, language, ready)
+        made = local_hints(local, video_id, found.info) if language is None else []
+        return _no_track(video_id, found.info, language, made)
     carried = (
         (f" --lang {language}" if language else "")
         + (" --local" if "--local" in invocation.flags else "")
         + (" --timestamps" if stamps else "")
     )
     if found.unavailable:
-        ready = found.retry_at is not None and local_ready(local, found.info)
-        return _unavailable(video_id, found, track, carried, ready)
+        wait = found.retry_at is not None
+        made = local_hints(local, video_id, found.info) if wait else []
+        return _unavailable(video_id, found, track, carried, made)
     if found.only_markers or (track.kind == LOCAL and not part.total):
         return _no_speech(video_id, found, track)
     codes = _head(found, track, language, part)

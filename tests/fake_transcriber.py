@@ -80,3 +80,19 @@ def transcriber(
     """Give the real adapter on the fake programs, the program on PATH or not."""
     found = {"whisper-ctranslate2": "/usr/bin/whisper-ctranslate2"} if program else {}
     return LocalTranscriber(programs, hub, found.get)
+
+
+THEN = (
+    "; then `transcript --local` makes a transcript on this machine from the "
+    "audio, with no caption request"
+)
+# The hint of `transcript` and `find` when the host has no local transcriber,
+# which is the default of the tests, and when it has no model.
+SETUP_HINT = (
+    "Run `youtube-axi doctor --offline` to see the command that installs the "
+    "local transcriber" + THEN
+)
+MODEL_SETUP_HINT = (
+    "Run `youtube-axi doctor --offline` to see the command that gets the model "
+    "(approximately 1.6 GB)" + THEN
+)

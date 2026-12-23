@@ -7,8 +7,9 @@ the downloader gets the audio into the temporary directory of the
 transcriber, and the transcriber makes the segments there. The directory is
 deleted at the end of the block, also after a failure. Only the segments go
 into the cache, as ``LOCAL_FILE``. No caption request occurs, and the record
-of caption requests is not read or written. ``local_ready`` tells the hints
-whether ``transcript --local`` can operate for a video.
+of caption requests is not read or written. ``local_hints`` gives the hint
+to ``transcript --local`` when it can operate for a video, and the hint to
+``doctor --offline`` when the program or the model is absent.
 """
 
 import dataclasses
@@ -25,6 +26,7 @@ from youtube_axi.domain.local import (
     LocalRecord,
     audio_format,
     local_fields,
+    local_hint,
     progress_line,
     segments_from,
     spoken_language,
@@ -56,6 +58,11 @@ ABSENT = {
         (MODEL_HINT,),
     ),
 }
+THEN = (
+    "; then `transcript --local` makes a transcript on this machine from the "
+    "audio, with no caption request"
+)
+SETUP_HINTS = {"program": INSTALL_HINT + THEN, "model": MODEL_HINT + THEN}
 UNREADABLE = "the local transcriber wrote no transcript that the tool can read"
 
 
@@ -78,18 +85,24 @@ class LocalPorts:
     progress: Callable[[str], None]
 
 
-def local_ready(transcriber: Transcriber, info: dict) -> bool:
-    """Tell whether ``transcript --local`` can operate for a video.
+def local_hints(transcriber: Transcriber, video_id: str, info: dict) -> list[str]:
+    """Give the hint to a local transcript of a video, or to its setup.
 
     Args:
         transcriber: The transcriber port; no run occurs.
+        video_id: The video ID.
         info: The metadata of the video.
 
     Returns:
-        True when the program and the model are on the host, and the
-        metadata has an audio format.
+        The ``transcript --local`` hint with its cost when the program and
+        the model are on the host. The ``doctor --offline`` hint when one of
+        them is absent, because ``transcript --local`` does not operate
+        then. No hint when the metadata has no audio format.
     """
-    return transcriber.absent() is None and audio_format(info) is not None
+    if audio_format(info) is None:
+        return []
+    absent = transcriber.absent()
+    return [SETUP_HINTS[absent] if absent else local_hint(video_id, info)]
 
 
 def _no_audio(video_id: str) -> Failure:

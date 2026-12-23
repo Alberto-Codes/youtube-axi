@@ -137,7 +137,8 @@ options, not a fixed order.
   the wait after a refusal. Nothing else starts it.
 - Use it only when the speech is necessary and a refusal is in the record,
   or the video has no captions. The `--local` hint shows in these states
-  when the host has the local transcriber and its model.
+  when the host has the local transcriber and its model. Without one of
+  them, a hint to `youtube-axi doctor --offline` shows in its place.
 - It costs approximately 11 to 22 s on the CPU for each minute of the
   video (more when the host is busy), for example 3 to 6 minutes for a
   video of 15 minutes, and a download of the audio.
@@ -147,9 +148,9 @@ options, not a fixed order.
   `transcript` line says `local transcript, model large-v3-turbo`.
 - The cache keeps it. Then `transcript`, `find` and `frames` read it with no
   request, when no YouTube caption track is in the cache.
-- If the local transcriber or its model is absent, the error says so, and
-  `youtube-axi doctor --offline` gives the install commands. Tell the user;
-  do not install it yourself.
+- If the local transcriber or its model is absent, the hint and the error
+  say so, and `youtube-axi doctor --offline` gives the install commands.
+  Tell the user; do not install it yourself.
 
 ## Images
 

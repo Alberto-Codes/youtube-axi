@@ -4,6 +4,7 @@ import json
 
 import pytest
 from fake_downloader import FIXTURES
+from fake_transcriber import SETUP_HINT
 from test_frames import FakeCutter
 from toon_decoder import decode
 
@@ -299,6 +300,7 @@ def test_a_video_without_captions_searches_the_description(capsys):
         "matches": "0 for 'zzz' in the description",
         "hits": [],
         "note": NO_TRACK,
+        "help": [SETUP_HINT],
     }
 
 
@@ -558,6 +560,7 @@ def test_a_video_without_captions_says_so_also_with_a_hit(capsys, fake):
         "description_hits": [{"text": "A short clip of a cat."}],
         "hits": [],
         "note": NO_TRACK,
+        "help": [SETUP_HINT],
     }
 
 

@@ -11,15 +11,15 @@ refusal, the hints give the time of the next caption request and the
 commands that operate. A wait before the caption request gives the ``wait``
 field. In the wait and for a video without a caption track, the
 ``transcript --local`` hint with its cost shows when the host can make a
-local transcript. A local transcript gets its own note and the nearest
-spelling, as automatic captions do.
+local transcript, and the hint to its setup shows when it cannot. A local
+transcript gets its own note and the nearest spelling, as automatic captions do.
 """
 
 import shlex
 
 from youtube_axi.adapters.toon import field, table, values
 from youtube_axi.application.captions import CaptionGate
-from youtube_axi.application.local import local_ready
+from youtube_axi.application.local import local_hints
 from youtube_axi.application.transcript import load_transcript
 from youtube_axi.application.video import Video
 from youtube_axi.cli.arguments import Invocation
@@ -34,7 +34,6 @@ from youtube_axi.domain.find import (
     nearest_spelling,
 )
 from youtube_axi.domain.frames import storyboard
-from youtube_axi.domain.local import local_hint
 from youtube_axi.domain.strip import strip_hint
 from youtube_axi.domain.video import details, unavailable_state
 from youtube_axi.ports import Cache, Downloader, Transcriber
@@ -103,17 +102,17 @@ def _matches(results: list[tuple[str, list[Hit]]], limit: int, found: Video) -> 
 
 
 def _caption_state(
-    video_id: str, results: list[tuple[str, list[Hit]]], found: Video, local: bool
+    video_id: str, results: list[tuple[str, list[Hit]]], found: Video, local: list[str]
 ) -> list[str]:
     """Write the state of the captions, and give the hint to search again.
 
     A track that the command cannot get now gives the ``captions`` field and
     the hint to search again later. In the wait after a refusal in the
     record of caption requests, the hint gives the time of the next caption
-    request instead, then ``transcript --local`` when the host can make a
-    local transcript, and the last hint names the commands that operate. A
+    request instead, then the hint to a local transcript or to its setup,
+    and the last hint names the commands that operate. A
     video without a caption track gives the ``note`` that the search read
-    only the description, and the ``--local`` hint. A term without a match
+    only the description, and the same local hint. A term without a match
     in a track that the search read gives the ``note`` about the kind of the
     captions.
 
@@ -121,13 +120,12 @@ def _caption_state(
         video_id: The video ID.
         results: Each term with its hits, in the order of the command line.
         found: The caption track that the search read, and its state.
-        local: Whether ``transcript --local`` can operate for the video.
+        local: The hint to a local transcript or to its setup, or no hint.
 
     Returns:
         The hint to search again, with the hint to the commands that operate
         in the wait, or no hint.
     """
-    made = [local_hint(video_id, found.info)] if local else []
     if found.track and found.unavailable:
         field("captions", unavailable_state(found.track, found.unavailable))
         quoted = " ".join(shlex.quote(term) for term, _ in results)
@@ -136,12 +134,12 @@ def _caption_state(
             return [f"{command} again later to also examine the transcript"]
         return [
             f"{command}{after(found.retry_at)} to also examine the transcript",
-            *made,
+            *local,
             continue_hint(video_id),
         ]
     if not found.track:
         field("note", NO_TRACK)
-        return made
+        return local
     if any(not hits for _, hits in results):
         field("note", NOTES.get(found.track.kind, "the captions are manual"))
     return []
@@ -304,7 +302,8 @@ def show(
         ports: The downloader, the cache and the caption gate.
         now: The current Unix time.
         limit_max: The largest ``--limit``.
-        local: The transcriber, for the ``--local`` hint; no run occurs.
+        local: The transcriber, for the ``--local`` hint or the hint to its
+            setup; no run occurs.
 
     Returns:
         0. An empty result is a success.
@@ -327,8 +326,8 @@ def show(
     field("matches", _matches(results, limit, found))
     _tables(results, limit)
     wanted = not found.track or found.retry_at is not None
-    ready = wanted and local_ready(local, found.info)
-    hints = _caption_state(video_id, results, found, ready)
+    made = local_hints(local, video_id, found.info) if wanted else []
+    hints = _caption_state(video_id, results, found, made)
     hints += _hints(video_id, results, limit, limit_max, found)
     if hints:
         values("help", hints)

@@ -12,7 +12,13 @@ from pathlib import Path
 
 import pytest
 from fake_downloader import FIXTURES
-from fake_transcriber import EMPTY, model_files, transcriber
+from fake_transcriber import (
+    EMPTY,
+    MODEL_SETUP_HINT,
+    SETUP_HINT,
+    model_files,
+    transcriber,
+)
 from test_doctor import FakePrograms, host
 from test_full import FakeCutter
 from toon_decoder import decode
@@ -439,7 +445,8 @@ def test_a_transcript_without_speech_is_a_definite_state(ready, capsys):
     ]
 
 
-# The hints: the local hint with its cost, only when the host can make it.
+# The hints: the local hint with its cost when the host can make it, and the
+# hint to `doctor --offline` when the program or the model is absent.
 
 
 def test_the_refusal_hints_of_transcript_and_find_name_the_local_flag(
@@ -468,13 +475,28 @@ def test_a_video_without_captions_gets_the_local_hint(ready, capsys):
     assert out["help"][0].startswith(f"Run `youtube-axi transcript {SILENT} --local`")
 
 
-def test_without_the_local_transcriber_no_local_hint_shows(cache_home, capsys):
+def test_without_the_local_transcriber_the_hint_names_doctor(cache_home, capsys):
     refusal(cache_home)
     for args in (("transcript", LESSON), ("find", LESSON, "abort")):
         out = run(capsys, *args)[1]
-        assert not any("--local" in hint for hint in out["help"])
+        assert out["help"][1] == SETUP_HINT
+    assert run(capsys, "transcript", SILENT)[1]["help"][-1] == SETUP_HINT
+    assert run(capsys, "find", SILENT, "cat")[1]["help"] == [SETUP_HINT]
+
+
+def test_without_the_model_the_hint_names_doctor_and_the_model(
+    monkeypatch, tmp_path, local_programs, capsys
+):
+    found = transcriber(tmp_path / "empty-hub", local_programs)
+    monkeypatch.setattr(cli, "make_transcriber", lambda: found)
+    assert run(capsys, "transcript", SILENT)[1]["help"][-1] == MODEL_SETUP_HINT
+
+
+def test_a_video_without_an_audio_format_gets_no_local_hint(fake, capsys):
+    info = json.loads((FIXTURES / SILENT / "info.json").read_text())
+    fake.infos[SILENT] = info | {"formats": []}
     out = run(capsys, "transcript", SILENT)[1]
-    assert not any("--local" in hint for hint in out["help"])
+    assert not any("local" in hint for hint in out["help"])
 
 
 def test_the_cache_counts_and_clears_the_local_transcript(ready, cache_home, capsys):

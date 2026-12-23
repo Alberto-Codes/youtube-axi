@@ -1033,7 +1033,7 @@ transcript: 0 caption tracks for this video
 help[2]: Run `youtube-axi video <video>` to see the description and the chapters,"Run `youtube-axi transcript <video> --local` to make a transcript on this machine from the audio, with no caption request; it takes approximately 1 to 2 min on the CPU"
 ```
 
-The `--local` hint shows only when the host has the local transcriber and its model, and the metadata has an audio format. See [Local transcript](#local-transcript).
+The `--local` hint shows when the host has the local transcriber and its model. Without one of them, a hint to `doctor --offline` shows in its place. The metadata must have an audio format. See [Local transcript](#local-transcript).
 
 A track that the command cannot get now gives the state of the `captions` signal, with exit code 0.
 The command does not keep the response. The next call requests the track again. The hint keeps `--lang`.
@@ -1123,7 +1123,20 @@ In the wait after a refusal, and for a video without captions, `transcript` and 
 ```
 
 - The cost is a range: the duration multiplied by 11 s and by 22 s for each minute, and the hint says `approximately`, for example `approximately 3 to 6 min on the CPU`. A cost below 90 s is in seconds, rounded to 10 s, with a minimum of 10 s. A longer cost is in whole minutes. When the two ends are the same, the hint gives one value. Without a duration in the metadata, the estimate uses 60 minutes.
-- The hint shows only when the local transcriber is on `PATH`, the model is in the Hugging Face cache, and the metadata has an audio format. Thus the command of the hint operates. Without the local transcriber or the model, `doctor` gives the install commands in its `optional` list.
+- The hint shows only when the local transcriber is on `PATH`, the model is in the Hugging Face cache, and the metadata has an audio format. Thus the command of the hint operates.
+- Without the local transcriber or the model, `transcript --local` does not operate. Then `transcript` and `find` give a hint to `doctor --offline` in the same position, because `doctor` gives the install commands in its `optional` list. The hint has no cost. Without the local transcriber:
+
+  ```
+  "Run `youtube-axi doctor --offline` to see the command that installs the local transcriber; then `transcript --local` makes a transcript on this machine from the audio, with no caption request"
+  ```
+
+  With the local transcriber and without the model:
+
+  ```
+  "Run `youtube-axi doctor --offline` to see the command that gets the model (approximately 1.6 GB); then `transcript --local` makes a transcript on this machine from the audio, with no caption request"
+  ```
+
+- A video without an audio format gets none of these hints.
 
 #### Errors
 
@@ -1178,10 +1191,10 @@ help[4]: Run `youtube-axi transcript Chapters001` after 2026-11-13 14:00 UTC to 
 
 - The times are in UTC. The state gives the time of the refusal and the time of the next caption request from the record. It gives no duration of the limit, because YouTube gives none.
 - YouTube limits only the caption requests. The metadata, the comments, the storyboards, the search and the stream operate. Thus the last hint gives the commands that send no caption request.
-- The second hint gives `transcript --local` with its cost, when the host has the local transcriber and its model. It reads the speech from the audio stream, which operates in the wait. See [Local transcript](#local-transcript).
+- The second hint gives `transcript --local` with its cost, when the host has the local transcriber and its model. Without one of them, the hint gives `doctor --offline` in its place. A local transcript reads the speech from the audio stream, which operates in the wait. See [Local transcript](#local-transcript).
 - A local transcript in the cache operates with no request in the wait. Then `transcript`, `find` and `frames` read it, and give no state of the refusal.
 - `video` gives the same state in the `captions` signal, from the record, with no request. Its `transcript` hint and its `find` hint give the time of the next caption request, for example `Run youtube-axi transcript Chapters001 after 2026-11-13 14:00 UTC to read the transcript`. The `transcript --from` hint of a URL time also gives it.
-- `find` gives the state in the `captions` field. Its first hint gives the time of the next caption request, for example `Run youtube-axi find Chapters001 abort after 2026-11-13 14:00 UTC to also examine the transcript`. The second hint gives `transcript --local`, when the host has the local transcriber and its model, and the next hint gives the commands that operate. The `transcript` hint of a chapter line hit also gives the time.
+- `find` gives the state in the `captions` field. Its first hint gives the time of the next caption request, for example `Run youtube-axi find Chapters001 abort after 2026-11-13 14:00 UTC to also examine the transcript`. The second hint gives `transcript --local`, when the host has the local transcriber and its model, and the next hint gives the commands that operate. Without one of them, the hint gives `doctor --offline` in its place. The `transcript` hint of a chapter line hit also gives the time.
 - `frames`, `frames --at` and `frames --full-size` give the state in the `captions` line, and no `transcript` hint. See [Moments without captions](#moments-without-captions).
 - `doctor` gives the state in its `captions` line, and the wait is a problem. See [`doctor`](#doctor).
 - A hint never says "again later" in the wait, because the record gives the time.
@@ -1322,7 +1335,7 @@ help[1]: "Run `youtube-axi find Chapters001 Versal` to find 'Versal', the captio
 - A video without a caption track gives only the count in the description: the `matches` line is `<n> for '<term>' in the description`, also when a term has a match.
   With more than one term: `0 for 'abort' and 1 for 'memory' in the description`.
 - The `note` says if the captions are automatic or manual: `the captions are manual`.
-- A video without a caption track always gives `note: 0 caption tracks, description only`, also when a term has a match. Its first hint gives `transcript --local` with its cost, when the host has the local transcriber and its model. See [Local transcript](#local-transcript).
+- A video without a caption track always gives `note: 0 caption tracks, description only`, also when a term has a match. Its first hint gives `transcript --local` with its cost, when the host has the local transcriber and its model. Without one of them, the hint gives `doctor --offline` in its place. See [Local transcript](#local-transcript).
 - A local transcript gives `note: the transcript is a local machine transcript, and names can have an incorrect spelling` after a term without a match. It also gets the nearest spelling.
 - After a term without a match, the command gives the `video --full` hint only when `video` cuts the description, at 500 characters.
   When the description has 500 characters or fewer, `video` shows all of it, and the `find` result already includes it.
@@ -1330,7 +1343,7 @@ help[1]: "Run `youtube-axi find Chapters001 Versal` to find 'Versal', the captio
 When the command cannot get the caption track now, it examines only the description. The exit code is 0.
 `captions` gives the state of the `captions` signal.
 The `matches` line gives only the count in the description, and always ends with `in the description (the captions are not available now)`, also when a term has a match.
-The first hint tells the agent to search again later. In the wait after a refusal, the `captions` field gives the time of the refusal and of the next caption request, the first hint gives the time of the next caption request, the second hint gives `transcript --local` when the host has the local transcriber and its model, and the last hint gives the commands that operate. See [Wait after a refusal](#wait-after-a-refusal).
+The first hint tells the agent to search again later. In the wait after a refusal, the `captions` field gives the time of the refusal and of the next caption request, the first hint gives the time of the next caption request, the second hint gives `transcript --local` when the host has the local transcriber and its model, or `doctor --offline` without one of them, and the last hint gives the commands that operate. See [Wait after a refusal](#wait-after-a-refusal).
 `find` waits for the spacing of caption requests as `transcript` does, and gives the `wait` field.
 This state is different from a video without a caption track: it gives the `captions` field and no `note`.
 `note: 0 caption tracks, description only` comes only from a video that has no caption track.

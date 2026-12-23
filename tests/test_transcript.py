@@ -5,6 +5,7 @@ import types
 
 import pytest
 from fake_downloader import FIXTURES
+from fake_transcriber import SETUP_HINT
 from toon_decoder import decode
 
 from youtube_axi import cli, domain
@@ -375,18 +376,14 @@ def test_an_absent_language_lists_the_languages(capsys):
 
 
 def test_a_video_without_captions_is_an_empty_state(capsys, fake):
-    for args in ([], ["--lang", "en"]):
+    video = f"Run `youtube-axi video {SILENT}` to see the description and the chapters"
+    for args, local in ([], [SETUP_HINT]), (["--lang", "en"], []):
         code, out = run(capsys, "transcript", SILENT, *args)
         assert (code, out) == (
             0,
             {
                 "transcript": "0 caption tracks for this video",
-                "help": [
-                    (
-                        f"Run `youtube-axi video {SILENT}` to see the description and"
-                        " the chapters"
-                    )
-                ],
+                "help": [video, *local],
             },
         )
     assert fake.calls == [("metadata", SILENT)]

@@ -62,7 +62,7 @@ def _total(term: str, hits: list[Hit], limit: int, read: bool) -> str:
 
     Returns:
         For example ``6 in the transcript and 0 in the description for
-        'pasito' (12 occurrences, 5 of 6 shown)``, or ``1 for 'relu'``.
+        'tempo' (12 occurrences, 5 of 6 shown)``, or ``1 for 'relu'``.
     """
     occurrences = sum(hit.count for hit in hits)
     notes = [f"{occurrences} occurrences"] if occurrences > len(hits) else []

@@ -327,7 +327,7 @@ def test_the_video_hints_after_comments_without_timestamps(capsys):
     run(capsys, "comments", "ManualCap01")
     _, out = run(capsys, "video", "ManualCap01")
     assert out["signals"]["comments"] == (
-        "about 2400000 total, 0 with timestamps in the top 20"
+        "about 31200 total, 0 with timestamps in the top 20"
     )
     assert out["help"] == [
         TRANSCRIPT_HINT.format("ManualCap01"),

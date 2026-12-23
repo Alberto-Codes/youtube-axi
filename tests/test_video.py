@@ -147,7 +147,7 @@ def test_manual_captions_and_a_cut_description(capsys):
     code, out = run(capsys, "video", "ManualCap01")
     assert code == 0
     assert len(out["video"]["description"]) == 500
-    assert out["video"]["description_size"] == "2351 chars and 500 shown"
+    assert out["video"]["description_size"] == "1604 chars and 500 shown"
     assert (
         out["signals"]["captions"] == "en (manual) 1940 chars and 4 other manual tracks"
     )
@@ -171,7 +171,7 @@ def test_full_shows_the_complete_description(capsys):
     code, out = run(capsys, "video", "ManualCap01", "--full")
     assert code == 0
     assert out["video"]["description"] == info("ManualCap01")["description"]
-    assert out["video"]["description_size"] == "2351 chars"
+    assert out["video"]["description_size"] == "1604 chars"
     assert out["help"] == [
         TRANSCRIPT_HINT.format("ManualCap01"),
         FIND_HINT.format("ManualCap01"),

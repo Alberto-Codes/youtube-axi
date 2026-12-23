@@ -375,11 +375,11 @@
     }
   ],
   "thumbnail": "https://i.ytimg.com/vi_webp/ManualCap02/maxresdefault.webp",
-  "description": "“Soft Tempo Glow” disponible ya en todas las plataformas digitales: https://example.com/stg\n“Quiet Pulse” disponible ya en todas las plataformas digitales: https://example.com/qp\n“Harbor Light” disponible ya en todas las plataformas digitales: https://example.com/hl\nShared Chorus disponible ya en todas las plataformas digitales: https://example.com/sc\n\n\nBest of Rio Vale / Lo mejor Rio Vale: https://example.com/best\nSubscribe here: https://example.com/sub\nSigue a Rio Vale:\nOfficial Site: https://example.com/rio\nFacebook: https://www.facebook.com/example.riovale/\nTwitter: https://twitter.com/example_riovale\nInstagram: https://www.instagram.com/example.riovale\n\n#RioVale #SoftTempoGlow #QuietPulse #HarborLight #SharedChorus #KeepTheGlow #NothingButTempo #RV\n\n\nMusic video by Rio Vale performing Soft Tempo Glow. (C) 2017 Example Music        ",
+  "description": "“Soft Tempo Glow” disponible ya en todas las plataformas digitales: https://example.com/stg\n“Quiet Pulse” disponible ya en todas las plataformas digitales: https://example.com/qp\n“Harbor Light” disponible ya en todas las plataformas digitales: https://example.com/hl\nShared Chorus disponible ya en todas las plataformas digitales: https://example.com/sc\n\n\nBest of Rio Vale / Lo mejor Rio Vale: https://example.com/best\nSubscribe here: https://example.com/sub\nSigue a Rio Vale:\nOfficial Site: https://example.com/rio\nFacebook: https://www.facebook.com/example.riovale/\nTwitter: https://twitter.com/example_riovale\nInstagram: https://www.instagram.com/example.riovale\n\n#RioVale #SoftTempoGlow #QuietPulse #HarborLight #SharedChorus #KeepTheGlow #NothingButTempo #RV\n\n\nMusic video by Rio Vale performing Soft Tempo Glow. (C) 2019 Example Music        ",
   "channel_id": "UC0000RioValeMusic000003",
   "channel_url": "https://www.youtube.com/channel/UC0000RioValeMusic000003",
   "duration": 282,
-  "view_count": 9171899100,
+  "view_count": 73504120,
   "average_rating": null,
   "age_limit": 0,
   "webpage_url": "https://www.youtube.com/watch?v=ManualCap02",
@@ -495,7 +495,7 @@
       }
     ]
   },
-  "comment_count": 4300000,
+  "comment_count": 41800,
   "chapters": null,
   "heatmap": [
     {
@@ -999,16 +999,16 @@
       "value": 0.0
     }
   ],
-  "like_count": 56807103,
+  "like_count": 905310,
   "channel": "Rio Vale",
-  "channel_follower_count": 32600000,
+  "channel_follower_count": 2140000,
   "creators": null,
   "channel_is_verified": true,
   "uploader": "Rio Vale",
-  "uploader_id": "@rio-vale-vevo",
-  "uploader_url": "https://www.youtube.com/@rio-vale-vevo",
-  "upload_date": "20170113",
-  "timestamp": 1484283602,
+  "uploader_id": "@rio-vale-music",
+  "uploader_url": "https://www.youtube.com/@rio-vale-music",
+  "upload_date": "20190822",
+  "timestamp": 1566489609,
   "availability": "public",
   "original_url": "ManualCap02",
   "webpage_url_basename": "watch",
@@ -1060,6 +1060,6 @@
     "role": "manual captions without a language, a term two times in one line, URLs in the description",
     "recorded": "2026-11-12",
     "yt_dlp": "2026.10.26",
-    "captions": "captions.en.json3 is built by hand (12 events, 6 lines with 'pasito' 2 times, times approximate); YouTube refused the caption request with HTTP 429 on 2026-11-12. No storyboard image and no comments are recorded."
+    "captions": "captions.en.json3 is built by hand (12 events, constructed lines that repeat, times approximate); YouTube refused the caption request with HTTP 429 on 2026-11-12. No storyboard image and no comments are recorded."
   }
 }

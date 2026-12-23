@@ -1,6 +1,6 @@
 [project]
 name = "youtube-axi"
-version = "0.1.0"
+version = "0.2.0"
 description = "AXI agent CLI that lets an agent read a YouTube video in small steps"
 readme = "README.md"
 license = "MIT"

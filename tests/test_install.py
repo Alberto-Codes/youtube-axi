@@ -4,8 +4,12 @@ import subprocess
 import sys
 from pathlib import Path
 
+from youtube_axi._version import VERSION
+
 ROOT = Path(__file__).resolve().parents[1]
 INSTALL = ROOT / "scripts/install"
+# A version that no release has; the test edits the copied checkout to it.
+EDITED = "999.0.0"
 
 
 def run_install(script: Path, prefix: Path, *extra: str, env=None, cwd=None):
@@ -56,7 +60,9 @@ def test_install_noop_update_uninstall_leave_home_unchanged(tmp_path):
     assert result.returncode == 0, result.stdout + result.stderr
     assert "status: installed" in result.stdout
     binary = prefix / "bin/youtube-axi"
-    assert subprocess.check_output([str(binary), "--version"], text=True) == "0.1.0\n"
+    assert (
+        subprocess.check_output([str(binary), "--version"], text=True) == f"{VERSION}\n"
+    )
 
     result = install()
     assert result.returncode == 0, result.stdout + result.stderr
@@ -66,11 +72,15 @@ def test_install_noop_update_uninstall_leave_home_unchanged(tmp_path):
     # A version change edits pyproject.toml and the constant of the fast path.
     for name in ("pyproject.toml", "src/youtube_axi/_version.py"):
         path = source / name
-        path.write_text(path.read_text().replace('"0.1.0"', '"0.1.1"', 1))
-    assert subprocess.check_output([str(binary), "--version"], text=True) == "0.1.0\n"
+        path.write_text(path.read_text().replace(f'"{VERSION}"', f'"{EDITED}"', 1))
+    assert (
+        subprocess.check_output([str(binary), "--version"], text=True) == f"{VERSION}\n"
+    )
     result = install()
     assert "status: installed" in result.stdout, result.stdout + result.stderr
-    assert subprocess.check_output([str(binary), "--version"], text=True) == "0.1.1\n"
+    assert (
+        subprocess.check_output([str(binary), "--version"], text=True) == f"{EDITED}\n"
+    )
 
     assert install("--uninstall").returncode == 0
     assert not binary.exists()
